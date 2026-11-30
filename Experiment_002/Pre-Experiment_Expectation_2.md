@@ -8,16 +8,42 @@ write-up links to that commit.
 
 - Folds run at time of registration: **zero**
 
-**Revision note.** Before this file was committed, and before any fold existed,
-three changes were made to close gaps that would have made predictions
-unfalsifiable or contradictory: prediction 1 was split into an absolute
-threshold (1a) and a noise-floor threshold (1b), which can conflict; numeric
-limits were put on predictions 2 and 3, which previously said only "no
-systematic drop" and "within a few points"; and prediction 5 was given an
-explicit aggregation rule for turning per-substitution AlphaMissense scores into
-an allele-level score, which could otherwise have been chosen after seeing the
-scores. All three tightened the predictions. Recorded for transparency: no fold
-had been run.
+**Revision note.** Five changes were made to this file after it was first
+written. **No fold had been run at the time of any of them**, which is the only
+thing that matters for pre-registration; they are recorded here rather than made
+silently.
+
+Three were made before the first commit, to close gaps that would have left
+predictions unfalsifiable or contradictory:
+
+1. Prediction 1 was split into an absolute threshold (**1a**) and a noise-floor
+   threshold (**1b**), because the two can conflict and the original wording hid
+   that.
+2. Numeric limits were put on predictions **2 and 3**, which previously said only
+   "no systematic drop" and "within a few points" — neither of which can fail.
+3. Prediction **5** was given an explicit aggregation rule for turning
+   per-substitution AlphaMissense scores into an allele-level score, which could
+   otherwise have been chosen after seeing the scores.
+
+Two were made after the first commit. Neither changes a prediction or a
+threshold:
+
+4. **A terminology correction.** The noise floor was called the "**between-seed**
+   spread" throughout. That is the wrong name. With ColabFold's defaults the five
+   ranked models of one sequence come from five different AlphaFold2 **model
+   parameter sets at a single fixed seed**, so the quantity measured is
+   model-to-model variation, not seed-to-seed variation. It is now called the
+   **between-model spread**. The measurement, the thresholds and every prediction
+   are unchanged — only the label was wrong. Experiment 001's ~0.2 Å ubiquitin
+   figure was measured the same way and is described the same way.
+
+5. **Two limitations were added** to the limitations section below, both found
+   while testing the analysis code against synthetic structures rather than after
+   seeing any real result: that global RMSD can conceal a genuine local change,
+   and that \*10's substitution sits immediately next to the excluded membrane
+   anchor. Both make the predictions **harder** to claim support for, not easier.
+
+All five tightened or clarified the pre-registration. None loosened it.
 
 ## The question
 
@@ -58,23 +84,25 @@ absolute terms.** Global Cα RMSD (residues 31–497, rank-1 vs rank-1) **under
 0.5 Å for all five**, including the break-it control.
 
 **1b. And every one will fall within the noise floor.** Each variant-vs-wild-type
-RMSD is **no greater than the between-seed spread** of that sequence's own five
-models.
+RMSD is **no greater than the between-model spread** of the wild-type's own five
+ranked models.
 
-> 1a and 1b are judged separately and can fail independently. If the between-seed
-> spread turns out larger than 0.5 Å, 1a may fail while 1b holds — that is not a
-> contradiction but a finding in itself, namely that CYP2D6 prediction is noisier
-> than the 0.2 Å seen for ubiquitin in Experiment 001, and it would be reported
-> as such. Registering both stops a large noise floor from being used after the
-> fact to excuse a failed prediction, and stops a small one from being ignored.
+> 1a and 1b are judged separately and can fail independently. If the
+> between-model spread turns out larger than 0.5 Å, 1a may fail while 1b holds —
+> that is not a contradiction but a finding in itself, namely that CYP2D6
+> prediction is noisier than the ~0.2 Å seen for ubiquitin in Experiment 001, and
+> it would be reported as such. Registering both stops a large noise floor from
+> being used after the fact to excuse a failed prediction, and stops a small one
+> from being ignored.
 
 **2. pLDDT will barely move at the mutated position.**
    - |ΔpLDDT| **under 5 points** at each substituted residue, and
    - the **mean signed ΔpLDDT within ±2 points** across all substituted
      positions, i.e. no systematic direction of change, and
-   - both judged against the **between-seed pLDDT variation at those same
-     positions**, computed from the wild-type's five models. A 4-point shift is
-     only meaningful if seed variation at that residue is smaller.
+   - both judged against the **between-model pLDDT variation at those same
+     positions**, computed from the wild-type's five ranked models. A 4-point
+     shift is only meaningful if the model-to-model spread at that residue is
+     smaller.
 
 **3. The break-it control will still come back confident.** Specifically:
    - mean pLDDT **within 3 points** of the wild-type mean, and
@@ -116,18 +144,24 @@ predictions 1–3 is wrong even if those predictions hold.
 
 ### The detection threshold, fixed in advance
 
-The between-seed spread — RMSD among the five ranked models of the *same*
-sequence — is computed **first**, before any variant comparison. Any claimed
-variant effect must exceed it. In Experiment 001 the five ubiquitin models
-varied by ~0.2 Å from seed noise alone.
+**Operational definition.** The **noise floor**, or **between-model spread**, is
+the RMSD among the five ranked models of the *same* sequence. With ColabFold's
+defaults those five come from five different AlphaFold2 model parameter sets at
+a single fixed random seed, so what it measures is model-to-model variation
+rather than seed-to-seed variation. Either way it is the pipeline's own
+disagreement with itself on identical input, which is exactly the quantity a
+genuine variant effect has to exceed. In Experiment 001 the five ubiquitin
+models varied by ~0.2 Å against the crystal structure, measured the same way.
 
-**A wild-type-to-variant difference smaller than that sequence's own
-between-seed spread is reported as no detectable effect.** This rule is
-registered now so it cannot be relaxed later. It is prediction 1b.
+It is computed **first**, before any variant comparison.
+
+**A wild-type-to-variant difference smaller than the between-model spread is
+reported as no detectable effect.** This rule is registered now so it cannot be
+relaxed later. It is prediction 1b.
 
 The noise floor is computed for **pLDDT as well as RMSD**: the per-residue pLDDT
-spread across the wild-type's five models, at each substituted position. A
-ΔpLDDT smaller than that spread is likewise no detectable effect. See
+spread across the wild-type's five ranked models, at each substituted position.
+A ΔpLDDT smaller than that spread is likewise no detectable effect. See
 prediction 2.
 
 ### Specificity requirement, fixed in advance
@@ -145,16 +179,23 @@ Decided now, so the result is not reasoned backwards from.
 | All folds identical, break-it confident | Expected. Folding is blind to these variants — shown on African alleles for the first time | Write up; justifies building later work on dedicated variant-effect predictors instead |
 | All folds identical, break-it disrupted | AF2 detects catastrophic damage but not graded functional loss | More interesting. Where is the threshold? → Experiment 003 |
 | \*17 or \*29 shifts but \*2 does not | A real and surprising signal | Attack seeds and settings hard before believing it; then worth a preprint |
-| Everything shifts, including \*2 | Almost certainly noise or a pipeline bug | Compare to between-seed spread; suspect the pipeline before the model |
+| Everything shifts, including \*2 | Almost certainly noise or a pipeline bug | Compare to the between-model spread; suspect the pipeline before the model |
 | AlphaMissense separates them | Purpose-built method succeeds where folding fails | Evidence that variant-effect predictors, not folding, are the right tool here |
 | AlphaMissense does not either | Nobody can currently predict these effects computationally | Stronger finding; sharper argument for African functional data |
 
 ## Settings to be held identical across all six runs
 
-Recorded at session 3 and not varied thereafter: ColabFold version string, MSA
-mode, template use, number of recycles, number of models, random seed, pair
-mode. If any setting drifts between runs, differences cannot be attributed to
-the mutation and the affected run is redone.
+Recorded at session 3 in [data/run_log.md](data/run_log.md) and not varied
+thereafter: ColabFold version string, MSA mode, pair mode, template use, model
+type, number of recycles, number of models, number of seeds, dropout, and the
+random seed. If any setting drifts between runs, differences cannot be
+attributed to the mutation and the affected run is redone.
+
+**Templates must be off.** Every solved CYP2D6 structure is wild-type, so with
+templates on AlphaFold can copy the wild-type fold onto the variants and the
+predicted null result becomes an artifact of the method rather than evidence
+about it. This is registered as a condition of the experiment, not a preference:
+a run with templates on does not count.
 
 ## Limitations acknowledged in advance
 
@@ -164,6 +205,19 @@ the mutation and the affected run is redone.
 - **The N-terminal membrane anchor** (~residues 1–30) is absent from every
   crystal structure, will be predicted at low pLDDT in an arbitrary position,
   and is excluded from all superpositions.
+- **\*10's substitution sits next to that excluded region.** P34S is residue 34,
+  four residues past the anchor boundary, in the part of the model where pLDDT is
+  lowest and model-to-model variation highest. So the allele with the largest
+  assigned functional drop is the one whose mutated site can be measured least
+  reliably. Its ΔpLDDT and local RMSD are reported with this caveat attached,
+  and the pLDDT noise floor at residue 34 specifically is checked before any
+  conclusion is drawn about \*10.
+- **Global RMSD can conceal a real local change.** In a synthetic test on a
+  497-residue chain, displacing 8 consecutive residues by 1.5 Å produced a global
+  Cα RMSD of only 0.19 Å — below a plausible noise floor and well below
+  prediction 1a's 0.5 Å threshold. Predictions 1a and 1b therefore cannot support
+  a null claim on their own, and local RMSD within 8 Å of each mutated position
+  is reported alongside them in every case.
 - **Reference structures are imperfect comparators.** 2F9Q is a Met-374 variant,
   ligand-free, open conformation, 3.0 Å, covering residues 23–497 with cloning
   artifacts at 24–29. Residues are mapped by pairwise alignment, never by
@@ -172,10 +226,14 @@ the mutation and the affected run is redone.
 - **The ground truth is contested.** A 2025 study reported \*17 showing higher
   activity than its assigned value for risperidone while \*29 showed very little,
   arguing activity should be substrate-dependent. Stated, not hidden.
-- **Sample of six**, one reference proteome, one prediction method.
+- **Sample of six**, one reference sequence, one prediction method.
 
 ## Status
 
 - ☑ Session 1 — six sequences built, every wild-type assertion passed, committed
 - ☑ PharmVar verification — all five allele definitions match release 6.2.29
   ([data/pharmvar_check.md](data/pharmvar_check.md))
+- ☑ Session 2 — this file committed and pushed, with zero folds run
+- ☐ Session 3 — fold all six, identical settings, templates off
+- ☐ Session 4 — analyse, noise floor first
+- ☐ Session 5 — AlphaMissense cross-check
