@@ -19,11 +19,13 @@ gene for it, and some of those versions work less well — meaning the same dose
 of a drug can be too much or too little for different people.
 
 Two of those weaker versions, called **\*17** and **\*29**, are common in
-sub-Saharan African populations. Each differs from the normal version by just
-one or two swapped amino acids — single letters changed in a chain of 497.
+sub-Saharan African populations. `*17` differs from the normal version at three
+positions and `*29` at four — a handful of single letters changed in a chain of
+497. And as you'll see below, only one or two of those letters are what actually
+distinguish them from a normal-working version.
 
 **AlphaFold2** is a program that predicts a protein's 3D shape from its
-sequence of letters. Our question: if we change those one or two letters, does
+sequence of letters. Our question: if we change those few letters, does
 AlphaFold2 predict a different shape?
 
 We expect **no**. We expect it to return essentially the same shape every time,
@@ -38,8 +40,11 @@ assume it can.
 
 We fold six sequences, not two. The important one is **\*2**.
 
-- \*17 differs from normal at 3 positions. Two of those 3 are also in \*2.
+- \*17 differs from normal at 3 positions. **Two of those 3 are also in \*2.**
 - But \*2 **works normally**. \*17 does not.
+- So the only thing that can explain \*17's reduced function is its one
+  remaining change, T107I. Same logic for \*29, which shares the same two with
+  \*2 and adds V136I and V338M.
 
 So if AlphaFold2 says "\*17 looks different from normal", we must ask: does it
 *also* say \*2 looks different? If yes, it isn't detecting broken function — it's
@@ -64,16 +69,28 @@ shape for *that*, the limitation is proven beyond argument.
 | **heme** | An iron-containing molecule CYP2D6 must hold to do its job. |
 | **apo** | "Without its partner molecule." Our predictions are apo — no heme in them. |
 | **ColabFold** | A free, easy way to run AlphaFold2 in Colab. |
-| **seed** | A random starting number. Same sequence + different seed = slightly different answer. This is noise, and we must measure it. |
+| **the 5 models** | AlphaFold2 is really five trained networks. Each gives its own answer for the same sequence, and ColabFold returns all five, ranked. Their disagreement with each other is our measure of noise. |
+| **seed** | A random starting number. Fixing it makes a run repeatable. We fix it and leave it alone. |
 
 ### The one statistical idea you need
 
-Run the same sequence twice and you get slightly different shapes — maybe 0.2 Å
-apart — from randomness alone. That's the **noise floor**.
+Give AlphaFold2 a sequence and it returns **five models** — five slightly
+different shapes for the very same input, because five different trained
+networks produced them. How far apart those five are is the **noise floor**.
 
-So if \*17 differs from normal by 0.15 Å, that is **not a finding**. It's smaller
-than the noise. We compute the noise floor *first*, before looking at any
-variant, so we can't fool ourselves later.
+So if `*17` differs from normal by 0.15 Å, but the wild-type's own five models
+differ from each other by 0.4 Å, then 0.15 Å is **not a finding**. It's smaller
+than the method's disagreement with itself.
+
+We compute the noise floor *first*, before looking at any variant, so we can't
+fool ourselves later.
+
+> **A note on naming.** This is sometimes loosely called the "between-seed
+> spread", including in an earlier draft of the pre-registration. That name is
+> wrong: with a fixed seed, the five models differ because they are five
+> *different networks*, not because of seed randomness. The correct name is the
+> **between-model spread**. The quantity is the same either way — the pipeline
+> disagreeing with itself on identical input.
 
 ---
 
@@ -326,11 +343,12 @@ evidence in
    [data/pharmvar_check.md](data/pharmvar_check.md).
 3. **Nothing is deprecated.** All five alleles are current in 6.2.29.
 
-**Two small boxes remain open** in that file: confirming C443 against the 2F9Q
-structure, and citing the 2025 substrate-dependence study. Neither blocks
-folding. There's also a box asking you to eyeball two or three alleles on the
-PharmVar site yourself — worth doing before you publish a claim resting on it,
-but not before you fold.
+The website spot-check is **done** — you checked \*17 and \*29 on pharmvar.org,
+and it was that check which surfaced the V136M discrepancy above. **Three boxes
+remain open** in that file, none of which blocks folding: confirming C443
+against the 2F9Q structure, citing the 2025 substrate-dependence study, and
+reporting the website display discrepancy to PharmVar. All three are write-up
+tasks.
 
 **Part 1 is done. Go to Part 2.**
 
@@ -341,9 +359,13 @@ but not before you fold.
 **Goal:** your predictions recorded and committed *before* any data exists.
 **Time:** ten minutes.
 
-Read [PREREGISTRATION.md](PREREGISTRATION.md). Change anything you disagree
-with. Then commit it, with a message like
+Read [Pre-Experiment_Expectation_2.md](Pre-Experiment_Expectation_2.md). Change
+anything you disagree with. Then commit it, with a message like
 `Pre-register predictions for Experiment 002 (no folds run)`.
+
+**☑ Done.** Committed as `Pre-Experiment_Expectation_2.md` with zero folds run.
+The file's revision note records the four changes made to it — three before the
+first commit, one terminology correction after — all with no fold in existence.
 
 ### Why this is not bureaucracy
 
@@ -375,28 +397,46 @@ This is the rule that protects the whole experiment: **every sequence gets
 identical settings.** If settings drift between runs, any difference you see
 might be the settings rather than the mutation, and you cannot tell which.
 
-Record all of these in your notebook before run one, and never change them:
+Record all of these in [data/run_log.md](data/run_log.md) before run one, and
+never change them. Where the form says `auto`, write down the value ColabFold
+actually resolved it to — it prints them — because "auto" is not a record.
 
 | Setting | Value | Why |
 |---|---|---|
 | ColabFold version | copy the exact version string it prints | the method must be the same each time |
+| `template_mode` / `use_templates` | **none / `False`** | **critical — see below** |
 | `msa_mode` | `mmseqs2_uniref_env` | how it finds similar sequences |
 | `pair_mode` | `unpaired_paired` | leave at default |
-| `model_type` | note exactly what it used | different models, different answers |
+| `model_type` | **`alphafold2_ptm`** — set it explicitly, don't leave `auto` | this is what Experiment 001 used; keeping it matches the two experiments |
 | `num_recycles` | fix a number, e.g. `3` | how many refinement passes |
-| `use_templates` | **`False`** | see the warning below |
-| `num_seeds` / models | enough to get **5 ranked models** | **required** — this is the noise floor |
+| `recycle_early_stop_tolerance` | set explicitly if the form offers it | otherwise runs can stop at different points |
+| `max_msa` | record it | changes how much of the MSA is used |
+| `num_seeds` | `1` | see the note below |
+| `use_dropout` | `False` | dropout would add randomness we don't want |
+| `num_relax` | `0` | relaxation adds variance and we don't need it |
 | random seed | fix it, e.g. `0` | makes runs repeatable |
+| GPU type | from `!nvidia-smi` | may vary between sessions; worth recording |
 
 **Two things to get right:**
 
 1. **Turn templates OFF.** Templates let AlphaFold copy from known CYP2D6
-   structures — which are all wild-type. It would be copying the normal shape
-   onto your variants, guaranteeing a null result for the wrong reason. That
-   would destroy the experiment's meaning.
-2. **You need 5 models per sequence.** Not 1. Those five are how you measure the
-   noise floor, and without it no result is interpretable. Check the output zip
-   contains `rank_001` through `rank_005`.
+   structures — and every one of them is wild-type. It would be copying the
+   normal shape onto your variants, producing your predicted null result for
+   entirely the wrong reason. This single setting decides whether the experiment
+   means anything. The verification cell in 3.3 checks it from the run's own
+   config, so you aren't trusting your memory of what you clicked.
+2. **You need 5 ranked models per sequence.** They *are* the noise floor, and
+   without them no RMSD is interpretable. With `num_seeds = 1` you get five,
+   because ColabFold runs AlphaFold2's five model parameter sets by default —
+   five networks, one seed. Don't raise `num_seeds` to get more: it multiplies
+   the runtime, and five is what Experiment 001 used. Check the zip contains
+   `rank_001` through `rank_005`.
+
+   **Rank is not model number.** In Experiment 001, `rank_001` was internally
+   `model_4`. Rank is the ordering by confidence; the model number says which of
+   the five networks produced it. Don't assume `rank_001` is the same network
+   across your six runs — it may not be, and that is fine, because the noise
+   floor is computed across all five regardless.
 
 ### Step 3.3 — Fold one sequence, then save it immediately
 
@@ -409,11 +449,62 @@ For each sequence, in this order — reference first:
 5. `CYP2D6*10`
 6. `CYP2D6_breakit`
 
-For each one:
+**Don't copy sequences out of the FASTA by hand.** A 497-letter paste that
+silently loses its last line looks completely normal and would invalidate the
+run. Put `cyp2d6_six_sequences.fasta` in your Drive at
+`MyDrive/Experiment_002/`, then add this cell **above** the ColabFold form and
+run it to get a clean one-line sequence:
 
-1. Open your FASTA, copy the sequence letters only — **no title line, no line
-   breaks, no spaces**
-2. Paste into the `query_sequence` box
+```python
+from google.colab import drive
+import hashlib, os
+drive.mount('/content/drive')
+
+FASTA = "/content/drive/MyDrive/Experiment_002/cyp2d6_six_sequences.fasta"
+
+def load_fasta(path):
+    seqs, name = {}, None
+    for line in open(path):
+        line = line.strip()
+        if line.startswith(">"):
+            name = line[1:].split(" |")[0]
+            seqs[name] = ""
+        elif line and name:
+            seqs[name] += line
+    return seqs
+
+seqs = load_fasta(FASTA)
+assert len(seqs) == 6, f"expected 6 sequences in the FASTA, found {len(seqs)}"
+
+# ---- change this one line per run ----
+WHICH = "CYP2D6*1"
+# --------------------------------------
+
+assert WHICH in seqs, f"{WHICH!r} not found. Available: {list(seqs)}"
+s = seqs[WHICH]
+assert len(s) == 497, f"{WHICH} is {len(s)} residues, expected 497"
+assert set(s) <= set("ACDEFGHIKLMNPQRSTVWY"), "unexpected characters"
+print(f"{WHICH}   length {len(s)}   sha256 {hashlib.sha256(s.encode()).hexdigest()[:12]}")
+print("\n--- copy the single line below into query_sequence ---\n")
+print(s)
+```
+
+Expected sha256 prefixes — check these match, they are your proof you folded
+what you think you folded:
+
+| Sequence | sha256 (first 12) |
+|---|---|
+| CYP2D6\*1 | `14269a668e47` |
+| CYP2D6\*2 | `3ed6c828c947` |
+| CYP2D6\*17 | `f6a0ec572c64` |
+| CYP2D6\*29 | `81ce7a4ec1ff` |
+| CYP2D6\*10 | `c6c2e81991ca` |
+| CYP2D6_breakit | `3ad3cf01c7aa` |
+
+Then, for each one:
+
+1. Run the cell above with `WHICH` set to the sequence you want
+2. Copy the printed single line into `query_sequence`
 3. Set `jobname` to something unambiguous: `cyp2d6_star17`
 4. **Runtime → Run all**
 5. Wait 15–30 minutes
@@ -429,11 +520,87 @@ drive.mount('/content/drive')
 !ls -la "/content/drive/MyDrive/Experiment_002/results/"
 ```
 
-7. Also record: the ColabFold version string, and **the MSA depth** it reports
-   (how many similar sequences it found). You need that number for prediction 4.
+7. **Verify the run before you trust it.** Three things can be checked
+   immediately, and all three are fatal if wrong:
+
+```python
+import glob, zipfile, json, hashlib, os
+
+z = sorted(glob.glob("*.result.zip"))[-1]
+print("checking", z)
+zf = zipfile.ZipFile(z)
+names = zf.namelist()
+
+# (a) five ranked models - the noise floor.
+#     Filter on "unrelaxed" so relaxed copies can't inflate the count.
+ranks = sorted(n for n in names
+               if "rank_00" in n and "unrelaxed" in n and n.endswith(".pdb"))
+print(f"\nranked unrelaxed PDB models: {len(ranks)}")
+for n in ranks:
+    print("   ", os.path.basename(n))
+assert len(ranks) == 5, f"NOT 5 MODELS (found {len(ranks)}) - no noise floor, redo this run"
+
+# (b) templates really were off - read it from the run's own config,
+#     and fail loudly if the config or the key is missing rather than
+#     silently passing.
+cfg = [n for n in names if n.endswith("config.json")]
+assert cfg, "no config.json in the zip - cannot verify settings"
+c = json.loads(zf.read(cfg[0]))
+print("\nconfig as recorded by the run:")
+for k in sorted(c):
+    print(f"   {k} = {c[k]}")
+assert "use_templates" in c, f"config has no use_templates key; keys are {sorted(c)}"
+assert c["use_templates"] is False, f"TEMPLATES WERE ON ({c['use_templates']}) - redo this run"
+
+# (c) the folded sequence is the one you intended
+a3m = [n for n in names if n.endswith(".a3m")]
+assert a3m, "no .a3m in the zip - cannot verify the query sequence"
+lines = zf.read(a3m[0]).decode().splitlines()
+query, seen_header = None, False
+for l in lines:
+    l = l.strip()
+    if not l or l.startswith("#"):          # a3m can start with a "#len cardinality" line
+        continue
+    if l.startswith(">"):
+        if seen_header:                      # second header = query already read
+            break
+        seen_header = True
+        continue
+    if seen_header:
+        query = l
+        break
+assert query, "could not read the query sequence from the a3m"
+query = query.replace("-", "")               # defensive: query row carries no gaps
+print(f"\nquery folded: {len(query)} residues, "
+      f"sha256 {hashlib.sha256(query.encode()).hexdigest()[:12]}")
+assert len(query) == 497, f"folded {len(query)} residues, expected 497 - redo this run"
+
+depth = sum(1 for l in lines if l.startswith(">"))
+print(f"MSA depth: {depth} sequences (counted from the a3m, query included)")
+print("   ^ record this for prediction 4, and count it the same way every run")
+```
+
+Compare that sha256 against the table above. If it doesn't match, you pasted the
+wrong sequence or lost characters — **redo the run**. This check is why the
+sha256 column exists: it proves after the fact what AlphaFold actually folded,
+rather than what you meant to give it.
+
+A note on MSA depth: counting `>` lines in the `.a3m` is not necessarily the
+same number ColabFold prints in its own output, since the two can count the
+query and filtered sequences differently. That's fine — prediction 4 is about
+whether depth is *the same across the six runs*, so any consistent counting
+method works. Just use the same one every time, and record which.
+
+8. Record the ColabFold version string, the MSA depth, and the settings in
+   [data/run_log.md](data/run_log.md). The MSA depth is prediction 4's
+   measurement and is not recoverable later without redoing the MSA.
 
 **Use a fresh session per sequence.** It avoids leftover state, and a
 disconnection then costs you one sequence rather than six.
+
+**Fill in the settings table in [data/run_log.md](data/run_log.md) before run 1**,
+resolving every `auto` to the value ColabFold actually used. "Identical settings
+across all six runs" is a claim you want to be able to demonstrate, not assert.
 
 ### Step 3.4 — Expect to be disconnected
 
@@ -507,7 +674,7 @@ assert len(wt_models) == 5, f"expected 5 models, found {len(wt_models)}"
 pairs = [rmsd(a, b)[0] for a, b in itertools.combinations(wt_models, 2)]
 noise_floor = max(pairs)
 
-print("pairwise RMSDs among the 5 wild-type models:")
+print("pairwise RMSDs among the 5 wild-type models (between-model spread):")
 print("  ", np.round(pairs, 3))
 print(f"\nmean {np.mean(pairs):.3f} Å, max {noise_floor:.3f} Å")
 print(f"\n>>> DETECTION THRESHOLD: {noise_floor:.3f} Å")
@@ -515,6 +682,11 @@ print(">>> Any variant difference below this is NO DETECTABLE EFFECT.")
 ```
 
 Write that number down. It is the yardstick for everything that follows.
+
+**The threshold uses `max`, not `mean`** — the most conservative choice, and it
+is fixed here deliberately. If you used the mean you could call a difference
+"detectable" that sits inside the range the method already produces on identical
+input. Decide this once, here, and don't revisit it after seeing the variants.
 
 ### Step 4.3 — The actual measurement
 
@@ -543,42 +715,67 @@ reference sequence". That distinction is the experiment.
 
 pLDDT is stored in the PDB file's B-factor column, one value per atom.
 
+**Same rule as before: the noise floor comes first.** Run this cell before you
+look at a single Δ, for exactly the reason given in 4.2.
+
 ```python
 def plddt(pdb_path):
     s = parser.get_structure("m", pdb_path)
     return {r.id[1]: r["CA"].get_bfactor()
             for r in s[0].get_residues() if "CA" in r}
 
-wt_p = plddt(wt_rank1)
-
 SITES = {"CYP2D6*2": [296, 486], "CYP2D6*17": [107, 296, 486],
          "CYP2D6*29": [136, 296, 338, 486], "CYP2D6*10": [34, 486],
          "breakit": [443]}
 
-for name, path in variants.items():
-    v_p = plddt(path)
-    print(f"\n{name}  (mean pLDDT {np.mean(list(v_p.values())):.1f} "
-          f"vs wild-type {np.mean(list(wt_p.values())):.1f})")
-    for pos in SITES[name]:
-        if pos in wt_p and pos in v_p:
-            d = wt_p[pos] - v_p[pos]
-            print(f"   position {pos}: {wt_p[pos]:.1f} -> {v_p[pos]:.1f}  (Δ {d:+.1f})")
-```
-
-**You also need the pLDDT noise floor**, per prediction 2 — the same logic as for
-RMSD. Add this before interpreting any Δ above:
-
-```python
-# per-residue pLDDT spread across the 5 wild-type models, at the substituted sites
+# pLDDT noise floor: spread across the 5 wild-type models, per substituted site
 all_sites = sorted({p for s in SITES.values() for p in s})
 wt_all = [plddt(m) for m in wt_models]
-print("site   seed spread (max-min across the 5 WT models)")
+
+plddt_floor = {}
+print("site   between-model spread (max-min across the 5 WT models)")
 for pos in all_sites:
     vals = [p[pos] for p in wt_all if pos in p]
-    print(f"  {pos:4d}   {max(vals) - min(vals):5.2f}   (values {np.round(vals, 1)})")
+    assert vals, f"residue {pos} missing from the wild-type models"
+    plddt_floor[pos] = max(vals) - min(vals)
+    print(f"  {pos:4d}   {plddt_floor[pos]:5.2f}   (values {np.round(vals, 1)})")
 ```
 
-A 4-point ΔpLDDT means nothing if seed variation at that residue is 6 points.
+A 4-point ΔpLDDT means nothing if the five wild-type models already disagree by
+6 points at that residue. Now, and only now, the comparison:
+
+```python
+wt_p = plddt(wt_rank1)
+wt_mean = np.mean(list(wt_p.values()))
+signed = []
+
+for name, path in variants.items():
+    v_p = plddt(path)
+    v_mean = np.mean(list(v_p.values()))
+    print(f"\n{name}  (mean pLDDT {v_mean:.1f} vs wild-type {wt_mean:.1f}, "
+          f"Δ {wt_mean - v_mean:+.1f})")
+    for pos in SITES[name]:
+        assert pos in wt_p and pos in v_p, f"residue {pos} missing from a model"
+        d = wt_p[pos] - v_p[pos]
+        signed.append(d)
+        flag = "" if abs(d) < 5 else "   <-- EXCEEDS 5 POINTS (prediction 2 fails)"
+        noise = plddt_floor[pos]
+        vs_noise = "within noise" if abs(d) <= noise else f"above noise ({noise:.2f})"
+        print(f"   position {pos}: {wt_p[pos]:.1f} -> {v_p[pos]:.1f}  "
+              f"(Δ {d:+.1f}, {vs_noise}){flag}")
+
+# prediction 2's third criterion: no systematic direction of change
+mean_signed = np.mean(signed)
+print(f"\nmean signed ΔpLDDT across all substituted positions: {mean_signed:+.2f}")
+print("prediction 2 requires this within ±2 points:",
+      "HOLDS" if abs(mean_signed) <= 2 else "FAILS")
+```
+
+That last block is prediction 2's third criterion, which is easy to forget: it
+is not enough that each individual shift is small, there must also be **no
+systematic direction** to them. A consistent 3-point drop at every mutated site
+would pass the per-residue test and still mean AlphaFold is registering
+something.
 
 **Watch the break-it control's mean pLDDT.** If C443Y comes back at 90-something
 — as confident as the working protein — that is your headline. A protein that
@@ -588,8 +785,14 @@ above 80.
 
 ### Step 4.5 — Remaining steps
 
-- **Local RMSD within 8 Å** of each mutated position. A real local change could
-  hide inside a flat global number, so look locally too.
+- **Local RMSD within 8 Å** of each mutated position. A real local change can
+  hide inside a flat global number, and the size of that effect is worth knowing
+  concretely: in a synthetic test on a 497-residue chain, moving 8 consecutive
+  residues by a full 1.5 Å produced a **global** Cα RMSD of only **0.19 Å** —
+  under a plausible noise floor, and well under prediction 1a's 0.5 Å. A real
+  structural change at a mutated site could therefore pass every global test in
+  this experiment unnoticed. This step is not optional, and prediction 1 should
+  not be reported without it.
 - **Compare against the crystal structure 2F9Q** to confirm the pipeline is
   producing a sane CYP2D6 at all. This needs genuine pairwise alignment
   (`Bio.Align.PairwiseAligner`) — 2F9Q covers residues 23–497 and has cloning
@@ -637,6 +840,16 @@ From hardest to spot to easiest:
    Identical settings, all six, no exceptions.
 4. **The membrane anchor.** Residues ~1–30 are predicted in an arbitrary
    position and will swamp your global RMSD. Always exclude them, and say so.
+
+   **And a consequence specific to this allele set:** `*10`'s substitution is
+   **P34S** — residue 34, just four residues past the anchor you are excluding.
+   It sits in the least reliable part of the model, where pLDDT is lowest and
+   model-to-model variation highest. So `*10`, the allele with the largest
+   functional drop, is also the one whose mutated site you can measure least
+   well. Report its ΔpLDDT and local RMSD with that caveat attached, and check
+   the pLDDT noise floor at residue 34 specifically before drawing any
+   conclusion from it. `S486T` is also near the C-terminus, though far less
+   exposed to this problem.
 5. **Residue numbers that don't line up with the crystal structure.** 2F9Q
    starts at residue 23 with artifacts at 24–29. Align, don't assume.
 6. **No heme in the prediction.** ColabFold predicts the apo-protein, so the
@@ -651,9 +864,12 @@ why they're listed.
 ## Where you are
 
 - ☑ **Part 1** — sequences built, every assertion passed (`C443` confirmed twice)
-- ☑ PharmVar check — all five definitions match release 6.2.29
-- ☑ **Part 2** — commit the predictions. **No folding before this. You are here.**
-- ☐ **Part 3** — fold all six, identical settings, save each zip to Drive at once
+- ☑ PharmVar check — all five definitions match release 6.2.29; website
+  spot-check done, and the `*29` V136M discrepancy run down and resolved
+- ☑ **Part 2** — predictions committed as `Pre-Experiment_Expectation_2.md`,
+  with zero folds run
+- ☐ **Part 3** — fold all six. **You are here.** Templates off, 5 models, `*1`
+  first, and verify each run before trusting it
 - ☐ **Part 4** — analyse: noise floor first, always
 - ☐ **Part 5** — AlphaMissense cross-check
 
@@ -665,4 +881,3 @@ for African pharmacogenomics are not. You will have **measured** it rather than
 cited it — and on alleles nobody has tested this way.
 
 A negative result with controls is a finding. Write it as one, not as an apology.
-
