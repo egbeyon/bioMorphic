@@ -8,7 +8,7 @@ write-up links to that commit.
 
 - Folds run at time of registration: **zero**
 
-**Revision note.** Five changes were made to this file after it was first
+**Revision note.** Six changes were made to this file after it was first
 written. **No fold had been run at the time of any of them**, which is the only
 thing that matters for pre-registration; they are recorded here rather than made
 silently.
@@ -34,8 +34,7 @@ threshold:
    parameter sets at a single fixed seed**, so the quantity measured is
    model-to-model variation, not seed-to-seed variation. It is now called the
    **between-model spread**. The measurement, the thresholds and every prediction
-   are unchanged — only the label was wrong. Experiment 001's ~0.2 Å ubiquitin
-   figure was measured the same way and is described the same way.
+   are unchanged — only the label was wrong.
 
 5. **Two limitations were added** to the limitations section below, both found
    while testing the analysis code against synthetic structures rather than after
@@ -43,7 +42,16 @@ threshold:
    and that \*10's substitution sits immediately next to the excluded membrane
    anchor. Both make the predictions **harder** to claim support for, not easier.
 
-All five tightened or clarified the pre-registration. None loosened it.
+6. **A misstatement about Experiment 001 was corrected.** This file previously
+   said Experiment 001's ~0.2 Å ubiquitin figure was "measured the same way" as
+   the between-model spread. It was not. That 0.2 Å is the range of the five
+   models' RMSDs *against the 1UBQ crystal structure* (0.705–0.902 Å), which is
+   the spread of their distances from an external reference, not their distance
+   from each other. The between-model spread was never measured in Experiment
+   001, so this experiment has **no prior estimate** of its own detection
+   threshold. Corrected in the detection-threshold section below.
+
+All six tightened or corrected the pre-registration. None loosened it.
 
 ## The question
 
@@ -90,8 +98,8 @@ ranked models.
 > 1a and 1b are judged separately and can fail independently. If the
 > between-model spread turns out larger than 0.5 Å, 1a may fail while 1b holds —
 > that is not a contradiction but a finding in itself, namely that CYP2D6
-> prediction is noisier than the ~0.2 Å seen for ubiquitin in Experiment 001, and
-> it would be reported as such. Registering both stops a large noise floor from
+> prediction is noisier than ubiquitin was in Experiment 001, and it would be
+> reported as such. Registering both stops a large noise floor from
 > being used after the fact to excuse a failed prediction, and stops a small one
 > from being ignored.
 
@@ -150,8 +158,18 @@ defaults those five come from five different AlphaFold2 model parameter sets at
 a single fixed random seed, so what it measures is model-to-model variation
 rather than seed-to-seed variation. Either way it is the pipeline's own
 disagreement with itself on identical input, which is exactly the quantity a
-genuine variant effect has to exceed. In Experiment 001 the five ubiquitin
-models varied by ~0.2 Å against the crystal structure, measured the same way.
+genuine variant effect has to exceed.
+
+**This quantity has not been measured before in this project.** Experiment 001
+reported that its five ubiquitin models spanned 0.705–0.902 Å *against the 1UBQ
+crystal structure* — a range of about 0.2 Å. That is a **different measurement**:
+it is the spread of each model's distance from an external reference, not the
+models' distance from one another. Two models could each sit 0.8 Å from the
+crystal and still be considerably further apart from each other. So the ~0.2 Å
+figure is a loose intuition about ensemble variability, not a between-model
+spread, and it is **not** a prior estimate of the threshold this experiment
+will use. Experiment 002 measures the between-model spread directly, and
+whatever it comes to is the threshold.
 
 It is computed **first**, before any variant comparison.
 
