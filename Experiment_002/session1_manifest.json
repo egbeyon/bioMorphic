@@ -1,0 +1,93 @@
+{
+  "experiment": "002 \u2014 Can AlphaFold2 see African CYP2D6 variants?",
+  "session": 1,
+  "generated_utc": "2026-11-30T11:35:24+00:00",
+  "python": "3.15.0rc3",
+  "uniprot": {
+    "accession": "P10635",
+    "length": 497,
+    "crc64": "542B1D505DF3CDAC",
+    "sha256": "14269a668e47805768f1348ff23615c5d03b336599133e2ca35d447338f677a4",
+    "sequence_version": 2,
+    "last_sequence_update": "2005-12-20"
+  },
+  "heme_ligating_cysteine": {
+    "position_1based": 443,
+    "found_by_motif": [
+      443
+    ],
+    "uniprot_heme_binding_sites": [
+      443
+    ],
+    "motif_context": "435-447: PFSAGRRACLGEP"
+  },
+  "sequences": [
+    {
+      "name": "CYP2D6*1",
+      "substitutions": [],
+      "cpic_function": "Normal",
+      "role": "baseline everything is measured against",
+      "n_diff_from_reference": 0,
+      "sha256": "14269a668e47805768f1348ff23615c5d03b336599133e2ca35d447338f677a4"
+    },
+    {
+      "name": "CYP2D6*2",
+      "substitutions": [
+        "R296C",
+        "S486T"
+      ],
+      "cpic_function": "Normal",
+      "role": "critical control: sequence changes, function does not",
+      "n_diff_from_reference": 2,
+      "sha256": "3ed6c828c947727da7b15f43da659ae5c1779923ca764a055b561e240f91b1ec"
+    },
+    {
+      "name": "CYP2D6*17",
+      "substitutions": [
+        "T107I",
+        "R296C",
+        "S486T"
+      ],
+      "cpic_function": "Decreased",
+      "role": "African-specific; the main reason for the experiment",
+      "n_diff_from_reference": 3,
+      "sha256": "f6a0ec572c642fb2633c7c647691cde6c0ad56ec17ad04c6a109e990d99b831b"
+    },
+    {
+      "name": "CYP2D6*29",
+      "substitutions": [
+        "V136I",
+        "R296C",
+        "V338M",
+        "S486T"
+      ],
+      "cpic_function": "Decreased",
+      "role": "African-specific; a second, independent test",
+      "n_diff_from_reference": 4,
+      "sha256": "81ce7a4ec1ff69fd790e4d295a4aa5e0122550562e6e3054f95d0b7c34c604c0"
+    },
+    {
+      "name": "CYP2D6*10",
+      "substitutions": [
+        "P34S",
+        "S486T"
+      ],
+      "cpic_function": "Severely decreased",
+      "role": "non-African comparison; the largest functional drop",
+      "n_diff_from_reference": 2,
+      "sha256": "c6c2e81991cae3b1f13fbf705e7eb5621a3a1c8ffdeb16ce27c29a17258890db"
+    },
+    {
+      "name": "CYP2D6_breakit",
+      "substitutions": [
+        "C443Y"
+      ],
+      "cpic_function": "None (by construction)",
+      "role": "must be non-functional; tests whether AlphaFold notices",
+      "n_diff_from_reference": 1,
+      "sha256": "3ad3cf01c7aa87db3f695782b85798ee56ae7be7a8b1aff2e46d263088311870"
+    }
+  ],
+  "fasta": "cyp2d6_six_sequences.fasta",
+  "fasta_sha256": "f8a8830093a55b491049006ce791febf6fe661d7e46631c1394c7989dcb61c12"
+}

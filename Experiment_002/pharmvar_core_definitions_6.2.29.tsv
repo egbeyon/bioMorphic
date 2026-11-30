@@ -1,0 +1,20 @@
+# PharmVar core (allele-defining) variants, release 6.2.29
+# Source: https://www.pharmvar.org/get-download-file?name=CYP2D6&refSeq=ALL&fileType=zip&version=current
+# Reference sequence: NG_008376.4 (RefSeqGene). VI = PharmVar's own variant impact annotation.
+# CYP2D6*1 is the REFERENCE haplotype (no variants); *1.001 is also REFERENCE.
+# NOTE: *29's V136I is a multi-nucleotide change spanning 6679-6681 (GTG->ATC),
+# listed here as one row. The haplotype TSV splits it into rs61736512 (6679 G>A)
+# and rs1058164 (6681 G>C); BOTH are required. 6679 alone gives V136M.
+Allele	Position	rsID	REF	ALT	ProteinImpact
+CYP2D6*1	REFERENCE				
+CYP2D6*2	7870	rs16947	C	T	R296C
+CYP2D6*2	9200	rs1135840	G	C	S486T
+CYP2D6*10	5119	rs1065852	C	T	P34S
+CYP2D6*10	9200	rs1135840	G	C	S486T
+CYP2D6*17	6041	rs28371706	C	T	T107I
+CYP2D6*17	7870	rs16947	C	T	R296C
+CYP2D6*17	9200	rs1135840	G	C	S486T
+CYP2D6*29	6679	.	GTG	ATC	V136I
+CYP2D6*29	7870	rs16947	C	T	R296C
+CYP2D6*29	8203	rs59421388	G	A	V338M
+CYP2D6*29	9200	rs1135840	G	C	S486T
