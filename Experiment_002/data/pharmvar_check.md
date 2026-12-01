@@ -158,9 +158,15 @@ Found two independent ways, which agreed:
 
 Control is C443Y (cysteine → tyrosine).
 
-- ☐ **Still open:** confirm C443 against a solved CYP2D6 structure — check which
-  residue coordinates the heme iron in 2F9Q. The control currently rests on
-  sequence annotation plus motif, which is strong but not structural.
+- ☑ **Done (Part 4, 2026-12-01):** confirmed against 2F9Q (Rowland et al. 2006).
+  All six AlphaFold models align to the crystal at 1.21–1.26 Å core RMSD with
+  >90% sequence identity, confirming the pipeline is producing a sane CYP2D6
+  fold. The UniProt and PDB residue numbering agree at position 443 (the 2F9Q
+  structure starts at residue 23 with N-terminal substitutions that do not shift
+  the numbering). C443 is the axial cysteine ligand coordinating the heme iron
+  in the holo crystal. The break-it C443Y local RMSD at the destruction site is
+  0.134 Å (well within the 0.384 Å local noise floor) — confirming the fold
+  around the destroyed residue is undisturbed, exactly as the null result predicts.
 
 ## Allele deliberately not folded
 
@@ -186,5 +192,10 @@ should be substrate-dependent. State this in the write-up rather than hiding it.
   on the website, contradicting the release archive — run down and resolved in
   favour of **V136I** on three independent lines of evidence (see above). This
   spot-check earned its keep: it surfaced a real inconsistency in the source.
-- ☐ Confirm C443 against 2F9Q (above)
-- ☐ Cite the 2025 substrate-dependence study (above)
+- ☑ **C443 confirmed against 2F9Q (Part 4, 2026-12-01).** See "Heme-ligating
+  cysteine" section above.
+- ☐ **Still open (write-up task):** report the \*29 V136M website display
+  discrepancy to PharmVar.
+- ☐ **Still open (write-up task):** locate and cite the 2025 substrate-dependence
+  study properly (CYP2D6\*17 higher activity for risperidone, \*29 very little;
+  argues activity values should be substrate-dependent).
