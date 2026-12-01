@@ -410,14 +410,14 @@ actually resolved it to — it prints them — because "auto" is not a record.
 | `model_type` | **`alphafold2_ptm`** — set it explicitly, don't leave `auto` | this is what Experiment 001 used; keeping it matches the two experiments |
 | `num_recycles` | fix a number, e.g. `3` | how many refinement passes |
 | `recycle_early_stop_tolerance` | set explicitly if the form offers it | otherwise runs can stop at different points |
-| `max_msa` | record it | changes how much of the MSA is used |
+| `max_msa` | **`512:1024`** — set explicitly, not `auto` | caps how much of the MSA the model uses; see below |
 | `num_seeds` | `1` | see the note below |
 | `use_dropout` | `False` | dropout would add randomness we don't want |
 | `num_relax` | `0` | relaxation adds variance and we don't need it |
 | random seed | fix it, e.g. `0` | makes runs repeatable |
 | GPU type | from `!nvidia-smi` | may vary between sessions; worth recording |
 
-**Two things to get right:**
+**Three things to get right:**
 
 1. **Turn templates OFF.** Templates let AlphaFold copy from known CYP2D6
    structures — and every one of them is wild-type. It would be copying the
@@ -437,17 +437,76 @@ actually resolved it to — it prints them — because "auto" is not a record.
    the five networks produced it. Don't assume `rank_001` is the same network
    across your six runs — it may not be, and that is fine, because the noise
    floor is computed across all five regardless.
+3. **Set `max_msa` to `512:1024`, not `auto`.** It takes the form
+   `max_seq:max_extra_seq` — how many MSA sequences the model actually reads, as
+   opposed to how many the search found. `512:1024` is what `auto` resolves to
+   for `alphafold2_ptm`, so setting it explicitly changes nothing about the run
+   and everything about the record.
+
+   This matters for **prediction 4**, because it means there are *two* different
+   "MSA depths" and they are not the same number:
+
+   - **depth found** — how many homologues the MMseqs2 search returned. This
+     varies with the query, so it is the number prediction 4 is actually about,
+     and the one to record per run.
+   - **depth used** — capped at 512 cluster centres plus 1024 extra. CYP2D6 is a
+     cytochrome P450, a very large and well-sampled family, so the search will
+     almost certainly return far more than that and the cap will bite in every
+     run.
+
+   So "depth used" will be identical across all six **by construction**, and
+   proves nothing. Record **depth found**, and compare MSA *composition*, not
+   just the count. That is what actually tests whether one changed residue is
+   being drowned out by its homologues.
+
+> **A possible Experiment 003, deliberately not done here.** Lowering `max_msa`
+> (to `16:32`, say) is a known way to make AlphaFold2 produce more diverse
+> structures, because it leans less on the homologue consensus. It is a
+> reasonable hypothesis — untested, as far as I know — that a shallower MSA
+> would make the model *more* sensitive to a single substitution, which is
+> precisely what this experiment expects it to be blind to. That is a separate
+> experiment needing its own pre-registration. **Do not try it mid-run.**
+> Changing `max_msa` between the six sequences would make every comparison
+> between them meaningless.
 
 ### Step 3.3 — Fold one sequence, then save it immediately
 
-For each sequence, in this order — reference first:
+## ▸ The run card — this is the whole of Part 3
 
-1. `CYP2D6*1` ← do this one first
-2. `CYP2D6*2`
-3. `CYP2D6*17`
-4. `CYP2D6*29`
-5. `CYP2D6*10`
-6. `CYP2D6_breakit`
+Everything below is detail. **The loop itself is six steps, repeated six times:**
+
+```
+  1. loader cell:  WHICH = "CYP2D6*17"      <- change
+  2. paste the printed sequence into         query_sequence
+  3. jobname =     cyp2d6_star17             <- change (MUST be unique)
+  4. check         template_mode = none      <- every single time
+  5. Runtime -> Run all                      (15-30 min)
+  6. zip saved to Drive + verification passes
+```
+
+**Only two things change between runs: `WHICH` and `jobname`.** Nothing else is
+touched. That is what "identical settings across all six" means in practice.
+
+| # | `WHICH` | `jobname` | Done |
+|---|---|---|---|
+| 1 | `CYP2D6*1` | `cyp2d6_star1` | ☐ |
+| 2 | `CYP2D6*2` | `cyp2d6_star2` | ☐ |
+| 3 | `CYP2D6*17` | `cyp2d6_star17` | ☐ |
+| 4 | `CYP2D6*29` | `cyp2d6_star29` | ☐ |
+| 5 | `CYP2D6*10` | `cyp2d6_star10` | ☐ |
+| 6 | `CYP2D6_breakit` | `cyp2d6_breakit` | ☐ |
+
+Six runs, six zips, one per row. **`CYP2D6*1` must be first** — it is the
+baseline everything is measured against and it is where you find out whether the
+settings are right. After that the order is bookkeeping, not science, though
+`*2` and `*17` are the two that make the experiment mean anything, so do those
+next if time or compute is tight.
+
+**`jobname` must be different every run.** ColabFold names the output folder and
+the zip after it, so reusing a jobname risks overwriting the previous result or
+copying the wrong file to Drive. This is the easiest way to quietly lose a run.
+
+---
 
 **Don't copy sequences out of the FASTA by hand.** A 497-letter paste that
 silently loses its last line looks completely normal and would invalidate the
@@ -501,15 +560,46 @@ what you think you folded:
 | CYP2D6\*10 | `c6c2e81991ca` |
 | CYP2D6_breakit | `3ad3cf01c7aa` |
 
-Then, for each one:
+### Set up the notebook once, before the first run
 
-1. Run the cell above with `WHICH` set to the sequence you want
-2. Copy the printed single line into `query_sequence`
+**Do not hit Run all yet.** The settings are spread across several form cells,
+and Run all executes each one with whatever is currently in its boxes. Set them
+all first. These are dropdowns and tick-boxes — you change the widget, not the
+code.
+
+The cells are titled roughly as below; exact titles and ordering vary between
+ColabFold versions, so go by the **field name**, not the cell number:
+
+| Form cell | Set |
+|---|---|
+| **Input protein sequence(s)** | `query_sequence` (pasted), `jobname`, `num_relax` = **0**, `template_mode` = **none** |
+| **MSA options** | `msa_mode` = `mmseqs2_uniref_env`, `pair_mode` = `unpaired_paired` |
+| **Advanced settings** | `model_type` = `alphafold2_ptm`, `num_recycles` = `3`, `max_msa` = `512:1024`, `num_seeds` = `1`, `use_dropout` = **unticked**, and `random_seed` = `0` if your version has it |
+
+`num_relax` and `template_mode` are easy to miss — they sit in the **first**
+cell alongside the sequence, not in Advanced settings.
+
+**Then append two cells at the very bottom of the notebook**, after the existing
+"Package and download results" cell: the Drive-copy cell and the verification
+cell, both below. Putting them there means a single Run all folds, saves to
+Drive, and verifies — so a disconnection after the fold can't cost you the
+result. That is the whole reason to put them in the notebook rather than running
+them by hand afterwards.
+
+### Then, for each sequence
+
+1. Set `WHICH` in the loader cell and run **just that cell** (Shift+Enter)
+2. Triple-click the printed sequence line to select it, and copy it into
+   `query_sequence`
 3. Set `jobname` to something unambiguous: `cyp2d6_star17`
-4. **Runtime → Run all**
-5. Wait 15–30 minutes
-6. **The moment the zip appears, copy it to Google Drive.** Before anything
-   else. Free Colab will disconnect you, and an unsaved result is gone.
+4. Confirm `template_mode` is still **none** — check it every single time
+5. **Runtime → Run all**
+6. Wait 15–30 minutes. If a Drive authorisation pop-up appears during the run,
+   approve it — the loader cell re-mounts Drive, which is harmless, but it will
+   block until you do.
+7. The appended cells then save the zip to Drive and verify it. If you did *not*
+   append them, run them by hand now, **starting with the Drive copy** — free
+   Colab will disconnect you, and an unsaved result is gone.
 
 ```python
 from google.colab import drive
@@ -520,8 +610,8 @@ drive.mount('/content/drive')
 !ls -la "/content/drive/MyDrive/Experiment_002/results/"
 ```
 
-7. **Verify the run before you trust it.** Three things can be checked
-   immediately, and all three are fatal if wrong:
+**The verification cell.** Three things are checked, and all three are fatal if
+wrong — none of them produces an error on its own:
 
 ```python
 import glob, zipfile, json, hashlib, os
@@ -591,12 +681,24 @@ query and filtered sequences differently. That's fine — prediction 4 is about
 whether depth is *the same across the six runs*, so any consistent counting
 method works. Just use the same one every time, and record which.
 
-8. Record the ColabFold version string, the MSA depth, and the settings in
-   [data/run_log.md](data/run_log.md). The MSA depth is prediction 4's
-   measurement and is not recoverable later without redoing the MSA.
+**Then record it.** The ColabFold version string, the MSA depth found, and the
+settings go in [data/run_log.md](data/run_log.md). MSA depth is prediction 4's
+measurement and is not recoverable later without redoing the MSA.
 
-**Use a fresh session per sequence.** It avoids leftover state, and a
-disconnection then costs you one sequence rather than six.
+**Fresh session per sequence, or stay in one?** Both are defensible, and this
+is a genuine trade-off rather than a rule:
+
+- **Staying in the same session** is usually better. The form settings persist,
+  so you change only `WHICH` and `jobname` and cannot accidentally re-enter a
+  setting wrongly. It also skips the dependency install each time. **Re-entering
+  nine settings six times by hand is a bigger threat to "identical settings"
+  than leftover state is.**
+- **A fresh session** avoids any leftover state and is what to use if a run
+  errors oddly, or if you are returning after a break. The cost is that you must
+  re-set every form field — so check them against
+  [data/run_log.md](data/run_log.md) before folding, not after.
+
+Either way, each zip goes to Drive before you start the next run.
 
 **Fill in the settings table in [data/run_log.md](data/run_log.md) before run 1**,
 resolving every `auto` to the value ColabFold actually used. "Identical settings
@@ -868,10 +970,16 @@ why they're listed.
   spot-check done, and the `*29` V136M discrepancy run down and resolved
 - ☑ **Part 2** — predictions committed as `Pre-Experiment_Expectation_2.md`,
   with zero folds run
-- ☐ **Part 3** — fold all six. **You are here.** Templates off, 5 models, `*1`
-  first, and verify each run before trusting it
-- ☐ **Part 4** — analyse: noise floor first, always
-- ☐ **Part 5** — AlphaMissense cross-check
+- ☑ **Part 3** — all six sequences folded (ColabFold 1.6.3, identical settings,
+  5 models each, templates off). Results verified in `data/run_log.md`.
+- ☑ **Part 4** — analysis complete. Noise floor 1.117 Å (model_2 outlier loop
+  at ~residue 150); *2/*17/*29 just above floor but *2 is also above → no
+  function-specific signal; *10/break-it well within noise; C443Y pLDDT 95.2
+  at the destroyed site — indistinguishable from WT. Results in `part4_outputs/`.
+- ☑ **Part 5** — AlphaMissense cross-check complete. P34S and C443Y flagged
+  likely_pathogenic; T107I, V136I, R296C, V338M, S486T all likely_benign.
+  Neither tool resolves the clinically important African alleles (\*17, \*29).
+  **Write the report.**
 
 ### If the result is boring
 
