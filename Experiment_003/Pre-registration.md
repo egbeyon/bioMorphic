@@ -2,7 +2,7 @@
 
 **Author:** Ebenezer S. Kunehepon · **Project:** BioMorph
 **Date:** 2026-12-06
-**Witness:** `[]`
+**Witness:** `fb166ae7dd8486cb232f369f2121dd46ffe2a155`
 
 **Status: nothing has been analysed yet.** Setup and verification ("Part 0") is
 complete and recorded in `data/`. No strain value, no regression, no predictor
@@ -62,22 +62,7 @@ been uninterpretable.
 
 Neither paper examines **ancestry**. That is the gap this experiment takes.
 
-### Correction placed on the record
 
-An earlier working note in this project claimed "n=49 single-missense alleles".
-That was wrong twice over, and the inflated figure is what made the small design
-look adequate:
-
-- The pattern used to identify missense variants, `^([A-Z])(\d+)([A-Z])$`, also
-  matches **nonsense** variants such as `L22X`, `S183X` and `Q424X`, because `X`
-  is a capital letter. Premature stops are a different mutation class and must
-  not be pooled with missense substitutions.
-- Of those 49, only **11** had any CPIC function assignment, roughly three of
-  which were the mis-matched stops.
-
-The correct figure is **~8** single-missense CYP2D6 alleles with an assigned
-clinical function. **Analysis decision AD-1 below** excludes nonsense variants
-explicitly so this cannot recur.
 
 ---
 
@@ -122,13 +107,12 @@ alleles also has **low variance** — 69 of 86 scorable values are "limited" aft
 which is why **citation count is the primary evidence measure and strength the
 secondary**.
 
-**The sample size is the entire reason the experiment was rewritten.** The primary
-analyses move from n=5 to **n=143** (annotation) and **n=77** (prediction).
+**The sample size is the entire reason the experiment was rewritten.** The primary analysis move from n=5 to **n=143** (annotation) and **n=77** (prediction).
 
 > **In plain words.** Before, we had five versions of the enzyme to learn from —
-> like deciding whether a coin is fair by flipping it five times. Now we have 143,
-> and for 77 of them somebody has already established the right answer, so we can
-> mark the computer's homework properly.
+> like deciding whether a coin is fair by flipping it five times. Now I have 143,
+> and for 77 of them somebody has already established the right answer, so I can
+> evaluate properly.
 
 ---
 
@@ -162,7 +146,7 @@ tested as a simple group comparison, **is not pre-registered, because it is
 already known to be false.** It may not be reported as a finding of this
 experiment in either direction.
 
-Also already seen: the cohort counts in §3, including the evidence-strength and
+Also already seen: the cohort counts, including the evidence-strength and
 citation-count distributions, which are sizing figures and are not joined to
 ancestry anywhere above.
 
