@@ -1,0 +1,134 @@
+{
+  "smoke": false,
+  "n_set_a": 143,
+  "n_alphamissense": 9424,
+  "n_esm": 113,
+  "gate5": {
+    "raw": {
+      "beta": -0.3307096800796332,
+      "odds_ratio": 0.7184137085781794,
+      "p": 0.05541726104905035,
+      "n": 143,
+      "formula": "unassigned ~ non_european_share_z"
+    },
+    "adjusted": {
+      "beta": 0.15593716869246302,
+      "odds_ratio": 1.1687527665183275,
+      "p": 0.5256512711918137,
+      "n": 143,
+      "formula": "unassigned ~ non_european_share_z + log_total_freq_z + n_groups_with_data_z"
+    },
+    "fires": false,
+    "study_effort_only": false,
+    "uninformative_collinear": false,
+    "max_abs_corr_index_vs_covariates": 0.4681899535631878,
+    "sensitivity": {
+      "secondary_index": {
+        "beta": -0.820863013144625,
+        "odds_ratio": 0.44005172016659716,
+        "p": 0.20059900591591417,
+        "n": 143,
+        "formula": "unassigned ~ concentration_z + log_total_freq_z + n_groups_with_data_z"
+      },
+      "missense_only": {
+        "beta": -0.045511196312639036,
+        "odds_ratio": 0.9555089043356418,
+        "p": 0.9001913341255136,
+        "n": 86,
+        "formula": "unassigned ~ non_european_share_z + log_total_freq_z + n_groups_with_data_z"
+      },
+      "unknown_only": {
+        "beta": 0.001782746627995101,
+        "odds_ratio": 1.0017843366655026,
+        "p": 0.9947517267530815,
+        "n": 143,
+        "formula": "unknown_only ~ non_european_share_z + log_total_freq_z + n_groups_with_data_z"
+      }
+    },
+    "n": 143,
+    "n_unassigned": 66
+  },
+  "gate6": {
+    "models": {
+      "am_score": {
+        "beta": -0.3862734006801175,
+        "odds_ratio": 0.6795847013596815,
+        "p": 0.38565469041353906,
+        "n": 45,
+        "formula": "err ~ non_european_share_z + log_total_freq_z + n_groups_with_data_z",
+        "cut": 0.5,
+        "error_rate": 0.4
+      },
+      "esm_score": {
+        "beta": -0.378350144739986,
+        "odds_ratio": 0.6849906128105704,
+        "p": 0.3938285519769993,
+        "n": 45,
+        "formula": "err ~ non_european_share_z + log_total_freq_z + n_groups_with_data_z",
+        "cut": 6.7174296379089355,
+        "error_rate": 0.35555555555555557
+      }
+    },
+    "fires": false,
+    "both_significant": false,
+    "same_direction": true,
+    "one_model_only": false,
+    "esm_available": true,
+    "n_set_b": 77
+  },
+  "gate9": {
+    "computed": true,
+    "model": "negativebinomial",
+    "beta": 0.09699262324686782,
+    "p": 0.4530677485415123,
+    "n": 77,
+    "fires": false,
+    "rate_ratio": 1.1018522454990278,
+    "secondary_strength": {
+      "beta": -0.009098152035439316,
+      "p": 0.91404031757614,
+      "n": 76
+    },
+    "strength_distribution": {
+      "limited": 59,
+      "moderate": 12,
+      "strong": 4,
+      "definitive": 1
+    },
+    "n_zero_citations": 4
+  },
+  "ad15_circularity": {
+    "n_set_b": 77,
+    "n_zero_citations": 4,
+    "n_weak_strength": 0,
+    "n_flagged": 4,
+    "flagged_alleles": [
+      "*1",
+      "*124",
+      "*156",
+      "*161"
+    ],
+    "restricted_gate6": {
+      "am_score": {
+        "beta": -0.4826993919012627,
+        "odds_ratio": 0.6171153053521018,
+        "p": 0.28808962598198706,
+        "n": 43,
+        "formula": "err ~ non_european_share_z + log_total_freq_z + n_groups_with_data_z"
+      },
+      "esm_score": {
+        "beta": -0.3936189353500002,
+        "odds_ratio": 0.6746110777006477,
+        "p": 0.37836985673506585,
+        "n": 43,
+        "formula": "err ~ non_european_share_z + log_total_freq_z + n_groups_with_data_z"
+      }
+    }
+  },
+  "pvalues_for_gate10": {
+    "gate5_annotation": 0.5256512711918137,
+    "gate6_alphamissense": 0.38565469041353906,
+    "gate6_esm2": 0.3938285519769993,
+    "gate9_evidence": 0.4530677485415123
+  }
+}

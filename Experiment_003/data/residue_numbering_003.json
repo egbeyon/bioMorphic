@@ -1,0 +1,365 @@
+{
+  "p10635_length": 497,
+  "first_authentic_residue": 34,
+  "alphafold_models": {
+    "*1": {
+      "jobname": "cyp2d6_star1",
+      "first_residue": 1,
+      "last_residue": 497,
+      "n_residues": 497,
+      "contiguous": true,
+      "n_agree_with_p10635": 497,
+      "mismatches_vs_p10635": [],
+      "offset": 0
+    },
+    "*2": {
+      "jobname": "cyp2d6_star2",
+      "first_residue": 1,
+      "last_residue": 497,
+      "n_residues": 497,
+      "contiguous": true,
+      "n_agree_with_p10635": 495,
+      "mismatches_vs_p10635": [
+        {
+          "res_num": 296,
+          "model": "C",
+          "p10635": "R"
+        },
+        {
+          "res_num": 486,
+          "model": "T",
+          "p10635": "S"
+        }
+      ],
+      "offset": 0
+    },
+    "*17": {
+      "jobname": "cyp2d6_star17",
+      "first_residue": 1,
+      "last_residue": 497,
+      "n_residues": 497,
+      "contiguous": true,
+      "n_agree_with_p10635": 494,
+      "mismatches_vs_p10635": [
+        {
+          "res_num": 107,
+          "model": "I",
+          "p10635": "T"
+        },
+        {
+          "res_num": 296,
+          "model": "C",
+          "p10635": "R"
+        },
+        {
+          "res_num": 486,
+          "model": "T",
+          "p10635": "S"
+        }
+      ],
+      "offset": 0
+    },
+    "*29": {
+      "jobname": "cyp2d6_star29",
+      "first_residue": 1,
+      "last_residue": 497,
+      "n_residues": 497,
+      "contiguous": true,
+      "n_agree_with_p10635": 493,
+      "mismatches_vs_p10635": [
+        {
+          "res_num": 136,
+          "model": "I",
+          "p10635": "V"
+        },
+        {
+          "res_num": 296,
+          "model": "C",
+          "p10635": "R"
+        },
+        {
+          "res_num": 338,
+          "model": "M",
+          "p10635": "V"
+        },
+        {
+          "res_num": 486,
+          "model": "T",
+          "p10635": "S"
+        }
+      ],
+      "offset": 0
+    },
+    "*10": {
+      "jobname": "cyp2d6_star10",
+      "first_residue": 1,
+      "last_residue": 497,
+      "n_residues": 497,
+      "contiguous": true,
+      "n_agree_with_p10635": 495,
+      "mismatches_vs_p10635": [
+        {
+          "res_num": 34,
+          "model": "S",
+          "p10635": "P"
+        },
+        {
+          "res_num": 486,
+          "model": "T",
+          "p10635": "S"
+        }
+      ],
+      "offset": 0
+    },
+    "C443Y": {
+      "jobname": "cyp2d6_breakit",
+      "first_residue": 1,
+      "last_residue": 497,
+      "n_residues": 497,
+      "contiguous": true,
+      "n_agree_with_p10635": 496,
+      "mismatches_vs_p10635": [
+        {
+          "res_num": 443,
+          "model": "Y",
+          "p10635": "C"
+        }
+      ],
+      "offset": 0
+    }
+  },
+  "crystal_structures": {
+    "2F9Q": {
+      "first_resolved": 34,
+      "last_resolved": 497,
+      "n_authentic_resolved": 454,
+      "gaps_within_authentic": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "n_agree": 451,
+      "mismatches_vs_p10635": [
+        {
+          "res_num": 230,
+          "pdb": "D",
+          "p10635": "L"
+        },
+        {
+          "res_num": 231,
+          "pdb": "R",
+          "p10635": "L"
+        },
+        {
+          "res_num": 374,
+          "pdb": "M",
+          "p10635": "V"
+        }
+      ],
+      "offset": 0
+    },
+    "3QM4": {
+      "first_resolved": 33,
+      "last_resolved": 497,
+      "n_authentic_resolved": 464,
+      "gaps_within_authentic": [],
+      "n_agree": 464,
+      "mismatches_vs_p10635": [],
+      "offset": 0
+    },
+    "3TBG": {
+      "first_resolved": 31,
+      "last_resolved": 497,
+      "n_authentic_resolved": 464,
+      "gaps_within_authentic": [],
+      "n_agree": 464,
+      "mismatches_vs_p10635": [],
+      "offset": 0
+    }
+  },
+  "key_residues": [
+    {
+      "res_num": 443,
+      "expected": "CYS",
+      "role": "Heme axial ligand",
+      "note": "FxxGxxxCxG motif; confirmed Exp 002",
+      "in_alphafold_star1": "CYS",
+      "plddt_star1": 96.0,
+      "matches_expected": true,
+      "p10635": "C",
+      "in_2F9Q": "CYS",
+      "2F9Q_matches": true,
+      "in_3QM4": "CYS",
+      "3QM4_matches": true,
+      "in_3TBG": "CYS",
+      "3TBG_matches": true
+    },
+    {
+      "res_num": 301,
+      "expected": "ASP",
+      "role": "Proton relay",
+      "note": "Essential for catalysis",
+      "in_alphafold_star1": "ASP",
+      "plddt_star1": 93.62,
+      "matches_expected": true,
+      "p10635": "D",
+      "in_2F9Q": "ASP",
+      "2F9Q_matches": true,
+      "in_3QM4": "ASP",
+      "3QM4_matches": true,
+      "in_3TBG": "ASP",
+      "3TBG_matches": true
+    },
+    {
+      "res_num": 216,
+      "expected": "GLU",
+      "role": "Active site",
+      "note": "Substrate binding (Rowland 2006)",
+      "in_alphafold_star1": "GLU",
+      "plddt_star1": 75.31,
+      "matches_expected": true,
+      "p10635": "E",
+      "in_2F9Q": "GLU",
+      "2F9Q_matches": true,
+      "in_3QM4": "GLU",
+      "3QM4_matches": true,
+      "in_3TBG": "GLU",
+      "3TBG_matches": true
+    },
+    {
+      "res_num": 120,
+      "expected": "PHE",
+      "role": "Substrate binding",
+      "note": "Orients substrate aromatic ring vs heme",
+      "in_alphafold_star1": "PHE",
+      "plddt_star1": 92.75,
+      "matches_expected": true,
+      "p10635": "F",
+      "in_2F9Q": "PHE",
+      "2F9Q_matches": true,
+      "in_3QM4": "PHE",
+      "3QM4_matches": true,
+      "in_3TBG": "PHE",
+      "3TBG_matches": true
+    },
+    {
+      "res_num": 483,
+      "expected": "PHE",
+      "role": "Substrate binding",
+      "note": "Listed as F481 in some numbering",
+      "in_alphafold_star1": "PHE",
+      "plddt_star1": 87.12,
+      "matches_expected": true,
+      "p10635": "F",
+      "in_2F9Q": "PHE",
+      "2F9Q_matches": true,
+      "in_3QM4": "PHE",
+      "3QM4_matches": true,
+      "in_3TBG": "PHE",
+      "3TBG_matches": true
+    },
+    {
+      "res_num": 107,
+      "expected": "THR",
+      "role": "*17 substitution",
+      "note": "T107I",
+      "in_alphafold_star1": "THR",
+      "plddt_star1": 82.75,
+      "matches_expected": true,
+      "p10635": "T",
+      "in_2F9Q": "THR",
+      "2F9Q_matches": true,
+      "in_3QM4": "THR",
+      "3QM4_matches": true,
+      "in_3TBG": "THR",
+      "3TBG_matches": true
+    },
+    {
+      "res_num": 136,
+      "expected": "VAL",
+      "role": "*29 substitution",
+      "note": "V136I (not V136M -- see pharmvar check)",
+      "in_alphafold_star1": "VAL",
+      "plddt_star1": 92.12,
+      "matches_expected": true,
+      "p10635": "V",
+      "in_2F9Q": "VAL",
+      "2F9Q_matches": true,
+      "in_3QM4": "VAL",
+      "3QM4_matches": true,
+      "in_3TBG": "VAL",
+      "3TBG_matches": true
+    },
+    {
+      "res_num": 296,
+      "expected": "ARG",
+      "role": "*2/*17/*29/*10 shared",
+      "note": "R296C",
+      "in_alphafold_star1": "ARG",
+      "plddt_star1": 94.62,
+      "matches_expected": true,
+      "p10635": "R",
+      "in_2F9Q": "ARG",
+      "2F9Q_matches": true,
+      "in_3QM4": "ARG",
+      "3QM4_matches": true,
+      "in_3TBG": "ARG",
+      "3TBG_matches": true
+    },
+    {
+      "res_num": 338,
+      "expected": "VAL",
+      "role": "*29 substitution",
+      "note": "V338M",
+      "in_alphafold_star1": "VAL",
+      "plddt_star1": 98.19,
+      "matches_expected": true,
+      "p10635": "V",
+      "in_2F9Q": "VAL",
+      "2F9Q_matches": true,
+      "in_3QM4": "VAL",
+      "3QM4_matches": true,
+      "in_3TBG": "VAL",
+      "3TBG_matches": true
+    },
+    {
+      "res_num": 34,
+      "expected": "PRO",
+      "role": "*10 substitution",
+      "note": "P34S; FIRST authentic residue in crystals",
+      "in_alphafold_star1": "PRO",
+      "plddt_star1": 96.88,
+      "matches_expected": true,
+      "p10635": "P",
+      "in_2F9Q": "PRO",
+      "2F9Q_matches": true,
+      "in_3QM4": "PRO",
+      "3QM4_matches": true,
+      "in_3TBG": "PRO",
+      "3TBG_matches": true
+    },
+    {
+      "res_num": 486,
+      "expected": "SER",
+      "role": "Shared by all variants",
+      "note": "S486T",
+      "in_alphafold_star1": "SER",
+      "plddt_star1": 94.0,
+      "matches_expected": true,
+      "p10635": "S",
+      "in_2F9Q": "SER",
+      "2F9Q_matches": true,
+      "in_3QM4": "SER",
+      "3QM4_matches": true,
+      "in_3TBG": "SER",
+      "3TBG_matches": true
+    }
+  ]
+}

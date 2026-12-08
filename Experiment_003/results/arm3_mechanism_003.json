@@ -1,0 +1,115 @@
+{
+  "smoke": false,
+  "inputs": {
+    "activity": {
+      "urn": "urn:mavedb:00000095-a-1",
+      "path": "C:\\Users\\user\\Documents\\BioMorph\\03\\data\\mavedb\\00000095-a-1.csv",
+      "sha256": "5eadb2da3afb6ab8eb820baad71070707c4d1dcf6ea441ab8e19d85193a5655e"
+    },
+    "abundance": {
+      "urn": "urn:mavedb:00000095-b-1",
+      "path": "C:\\Users\\user\\Documents\\BioMorph\\03\\data\\mavedb\\00000095-b-1.csv",
+      "sha256": "773c9785b9f2a74c42ea5752369743815c02376d257d02c3764506835bfd6d90"
+    },
+    "P10635": {
+      "path": "C:\\Users\\user\\Documents\\BioMorph\\03\\data\\sequences\\P10635.fasta",
+      "sha256": "3fe2fd1e1d284bc5e11e78253876dd94c02aa24070dd4e9cb84b975ccfdb59f8"
+    },
+    "P11712": {
+      "path": "C:\\Users\\user\\Documents\\BioMorph\\03\\data\\sequences\\P11712.fasta",
+      "sha256": "56e8ae54136c5e198d13ee0705a6dfb7f5f496e50f58de82b2aafdc3a2487577"
+    }
+  },
+  "n_activity_variants": 6142,
+  "n_abundance_variants": 6370,
+  "gate8": {
+    "identity_pct": 41.23711340206186,
+    "n_aligned": 485,
+    "coverage": 0.2894736842105263,
+    "passes": false,
+    "n_d6_positions": 76,
+    "n_mapped_measured": 72,
+    "n_transferable_wt_matched": 22,
+    "wt_match_rate": 0.3055555555555556,
+    "require_wt_match": true,
+    "min_identity_pct": 40.0,
+    "min_coverage": 0.6
+  },
+  "validation": {
+    "checks": {
+      "*10 P34S": {
+        "label": "abundance",
+        "expected": "abundance",
+        "ok": true
+      },
+      "*17 T107I": {
+        "label": "wt_mismatch",
+        "expected": "not_abundance",
+        "ok": false
+      },
+      "*29 V136I": {
+        "label": "wt_mismatch",
+        "expected": "not_abundance",
+        "ok": false
+      }
+    },
+    "passed": false
+  },
+  "cutoffs": {
+    "abundance": 0.3004505975999999,
+    "activity": 0.1038178745
+  },
+  "gate7": {
+    "label_counts": {
+      "wt_mismatch": 85,
+      "abundance": 13,
+      "unmeasured": 6,
+      "neutral": 4
+    },
+    "n_testable": 13,
+    "computed": false,
+    "fires": false,
+    "p": null
+  },
+  "arm4_trigger": {
+    "c1_validation": false,
+    "c2_n_activity": 0,
+    "c2": false,
+    "c3": false,
+    "activity_positions": [],
+    "near_heme": null,
+    "fires": false
+  },
+  "gate7w_within_cyp2c9": {
+    "available": true,
+    "path": "C:\\Users\\user\\Documents\\BioMorph\\03\\data\\AlphaMissense-Search-P11712.tsv",
+    "computed": true,
+    "fires": true,
+    "p": 0.0015395084130472335,
+    "odds_ratio": 0.49493844049247604,
+    "n": 902,
+    "missed_rate": {
+      "abundance": 0.09574468085106383,
+      "activity": 0.1762295081967213
+    },
+    "label_counts": {
+      "neutral": 3519,
+      "abundance": 658,
+      "activity": 244
+    },
+    "table": {
+      "0": {
+        "activity": 201,
+        "abundance": 595
+      },
+      "1": {
+        "activity": 43,
+        "abundance": 63
+      }
+    }
+  },
+  "pvalues_for_gate10": {
+    "gate7_mechanism": null,
+    "gate7w_within_cyp2c9": 0.0015395084130472335
+  }
+}

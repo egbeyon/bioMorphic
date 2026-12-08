@@ -1,0 +1,54 @@
+# --- Python environment (recreate from data/requirements_003.txt) ---
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# --- Large downloadable inputs ---
+# Crystal structures: re-fetch with scripts/step0_5_crystal_structures.py.
+# SHA256s are recorded in data/crystal_structures_003.md, so the files are
+# verifiable without being stored here.
+data/structures/*.pdb
+data/structures/*.cif
+
+# PharmVar release archive (13.6 MB). The four allele-defining VCFs that the
+# Step 0.2 check actually depends on ARE committed, in data/pharmvar_vcf_6.2.29/.
+# Archive SHA256 is recorded in data/pharmvar_check_003.md.
+*.zip
+!data/pharmvar_vcf_6.2.29/*
+
+# --- Large analysis outputs ---
+# Keep CSV/JSON/MD results; exclude bulky binaries and model archives.
+*.pkl
+results/**/*.pdb
+
+# --- OS / editor noise ---
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Re-downloadable PharmVar release archive (13.6 MB). Covered by *.zip above;
+# the directory is listed here so its purpose is documented. Re-fetch with the
+# URL recorded in data/pharmvar_check_003.md; SHA256 is recorded there too.
+data/pharmvar_archive/
+
+# --- Re-downloadable analysis inputs (Arm 3) ---
+# MaveDB CYP2C9 scans (~2.8 MB) and UniProt FASTAs. Re-fetch with
+# scripts/arm3_mechanism.py, which records SHA256 for each in
+# results/arm3_mechanism_003.json so they are verifiable without being stored.
+data/mavedb/
+data/sequences/
+
+# ESM-2 scores: produced by notebooks/kaggle_esm2_scoring.ipynb.
+# Small, and Gate 6 depends on it, so it IS committed.
+!data/esm2_scores_003.csv
+
+# --- Smoke-run outputs ---
+# Results from a permuted-label dry run are meaningless; never commit them as
+# if they were results. Delete before the real run.
+
+# Raw HTML from the AlphaMissense browser (4.7 MB). Re-fetch with
+# scripts/fetch_alphamissense.py, which prints the checksum of both the HTML
+# and the parsed TSV. The parsed TSV itself IS committed, since Gate 7W
+# depends on it and it must not rely on a third-party site staying up.
+data/alphamissense_dl/

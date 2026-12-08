@@ -1,0 +1,84 @@
+{
+  "smoke": false,
+  "n_prespecified": 6,
+  "own_threshold": 0.01,
+  "bh_q": 0.05,
+  "gate4_source": "results/arm1_strain_003.json",
+  "arm1": {
+    "verdict": "C",
+    "verdict_label": "Wrong instrument",
+    "verdict_detail": "An effect of 92.38% of the open-to-closed shift is present, but it is not shown to be function-specific once substitution count is controlled for (Gate 4 p=0.2011, threshold p<0.01). With n=4 alleles this is an underpowered test, so Verdict C here means 'not demonstrated to be function-specific', NOT 'demonstrated to be driven by substitution count'.",
+    "gate1_passes": false,
+    "gate2_passes": true,
+    "gate3_computed": false,
+    "gate4_p": 0.20110137615302384
+  },
+  "tests": [
+    {
+      "test": "Gate 4  Arm 1 nested F-test",
+      "p": 0.20110137615302384,
+      "q": 0.5256512711918137,
+      "own": false,
+      "bh": false,
+      "confirmatory": false
+    },
+    {
+      "test": "Gate 5  annotation ~ ancestry",
+      "p": 0.5256512711918137,
+      "q": 0.5256512711918137,
+      "own": false,
+      "bh": false,
+      "confirmatory": false
+    },
+    {
+      "test": "Gate 6  AlphaMissense error",
+      "p": 0.38565469041353906,
+      "q": 0.5256512711918137,
+      "own": false,
+      "bh": false,
+      "confirmatory": false
+    },
+    {
+      "test": "Gate 6  ESM-2 error",
+      "p": 0.3938285519769993,
+      "q": 0.5256512711918137,
+      "own": false,
+      "bh": false,
+      "confirmatory": false
+    },
+    {
+      "test": "Gate 7W mechanism (within CYP2C9)",
+      "p": 0.0015395084130472335,
+      "q": 0.0092370504782834,
+      "own": true,
+      "bh": true,
+      "confirmatory": true
+    },
+    {
+      "test": "Gate 9  evidence depth",
+      "p": 0.4530677485415123,
+      "q": 0.5256512711918137,
+      "own": false,
+      "bh": false,
+      "confirmatory": false
+    }
+  ],
+  "gates_fired": {
+    "gate5": false,
+    "gate6": false,
+    "gate7": true,
+    "gate9": false
+  },
+  "verdict": "F",
+  "verdict_label": "Mechanism without disparity",
+  "gloss": "The abundance-detector account is CONFIRMED IN CYP2C9: AF2-derived prediction misses activity-type variants significantly more often than abundance-type ones. It is NOT extended to CYP2D6 -- Gate 8 failed, so that step is HYPOTHESIS ONLY. It does not fall unevenly across ancestry.",
+  "mandatory_caveats": [
+    "Gate 4 has n=4 alleles and 1 denominator degree of freedom. The test was pre-registered at this size; a non-significant p-value is an underpowered result, not evidence for the null.",
+    "Gate 3 was not computed here: the MSA depth ladder needs fresh ColabFold runs (kaggle_arm1_null_msa.ipynb). Gate 3 is NOT one of the six confirmatory tests, so Gate 10 is unaffected.",
+    "The null distribution used here comes from the five ranked models already on disk (10 pairs), not the pre-registered 25-model dropout null. It is reported as such and the dropout null remains outstanding.",
+    "DSSP was unavailable (failed: Exception): secondary structure, solvent accessibility and the buried-helix proline control are missing. Gates 1, 2 and 4 do not depend on them.",
+    "Gate 8 FAILED (coverage 28.9%): Arm 3 makes no CYP2D6 claim; the CYP2D6 extension is HYPOTHESIS ONLY.",
+    "Arm 3's internal validation FAILED: no CYP2D6 mechanism claim, whatever the p-value. Validation OVERRIDES.",
+    "Arm 4 trigger did not fire: Part 8 is NOT run, and the report must state which condition failed, with numbers."
+  ]
+}

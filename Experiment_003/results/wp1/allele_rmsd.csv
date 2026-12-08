@@ -1,0 +1,6 @@
+allele,ca_rmsd_vs_star1_A,exceeds_star1_null_max,exceeds_exp002_1p117
+*2,1.165441852240877,False,True
+*10,0.28243062799969615,False,False
+*17,1.15170580151038,False,True
+*29,2.220903554050396,True,True
+C443Y,0.35213878913064434,False,False

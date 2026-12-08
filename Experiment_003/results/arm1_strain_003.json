@@ -1,0 +1,623 @@
+{
+  "smoke": false,
+  "experiment": "003",
+  "arm": 1,
+  "parts": [
+    1,
+    2,
+    5
+  ],
+  "run_utc": "2026-12-07T11:13:37+00:00",
+  "environment": {
+    "pdanalysis": "0.0.4",
+    "biopython": "1.88",
+    "statsmodels": "0.15.0",
+    "scipy": "1.16.3",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.0",
+    "dssp": "failed: Exception",
+    "platform": "linux"
+  },
+  "inputs": {
+    "exp002_zips": {
+      "star1": "cyp2d6_star1.result",
+      "star2": "cyp2d6_star2.result",
+      "star10": "cyp2d6_star10.result",
+      "star17": "cyp2d6_star17.result",
+      "star29": "cyp2d6_star29.result",
+      "breakit": "cyp2d6_breakit.result"
+    },
+    "colabfold_config": {
+      "num_models": 5,
+      "num_seeds": 1,
+      "use_templates": false,
+      "use_dropout": false,
+      "model_type": "alphafold2_ptm",
+      "rank_by": "plddt"
+    },
+    "n_models_per_allele": 5,
+    "crystal_sha256_match": {
+      "2F9Q": true,
+      "3QM4": true,
+      "3TBG": true
+    }
+  },
+  "parameters": {
+    "neigh_cut": 13.0,
+    "min_plddt": 70.0,
+    "gate2_fraction": 0.05,
+    "gate4_alpha": 0.01,
+    "active_site_radius_A": 15.0,
+    "catalytic_radius_A": 10.0
+  },
+  "superposition": {
+    "n_residues": 451,
+    "rmsd_star1_vs_2f9q_A": 2.183527744516393,
+    "fe_to_c443_ca_A": 4.7311243090826185,
+    "excluded_residues": [
+      230,
+      231,
+      374
+    ],
+    "first_authentic_residue": 34,
+    "calibration_checks": [
+      {
+        "name": "n_superposed",
+        "got": 451.0,
+        "expected": 451,
+        "tolerance": 0,
+        "ok": true
+      },
+      {
+        "name": "rmsd_star1_vs_2f9q",
+        "got": 2.183527744516393,
+        "expected": 2.184,
+        "tolerance": 0.02,
+        "ok": true
+      },
+      {
+        "name": "fe_to_c443_ca",
+        "got": 4.7311243090826185,
+        "expected": 4.73,
+        "tolerance": 0.05,
+        "ok": true
+      },
+      {
+        "name": "d301_to_fe",
+        "got": 9.446822502556268,
+        "expected": 9.4,
+        "tolerance": 0.15,
+        "ok": true
+      },
+      {
+        "name": "f120_to_fe",
+        "got": 8.626888513733629,
+        "expected": 8.6,
+        "tolerance": 0.15,
+        "ok": true
+      },
+      {
+        "name": "f483_to_fe",
+        "got": 12.199185967302926,
+        "expected": 12.2,
+        "tolerance": 0.15,
+        "ok": true
+      },
+      {
+        "name": "e216_to_fe",
+        "got": 15.22901130415531,
+        "expected": 15.2,
+        "tolerance": 0.15,
+        "ok": true
+      }
+    ]
+  },
+  "plddt_mask": {
+    "threshold": 70.0,
+    "n_total": 497,
+    "n_kept": 488,
+    "masked_residues": [
+      1,
+      2,
+      3,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147
+    ],
+    "allele_sites_masked": [],
+    "e216_plddt": 75.31
+  },
+  "allele_table": [
+    {
+      "res_num": 34,
+      "res_name": "PRO",
+      "change": "P34S",
+      "alleles": "*10",
+      "ss": NaN,
+      "rsa": NaN,
+      "buried": false,
+      "plddt": 96.88,
+      "dist_to_fe": 29.012992249949324,
+      "dist_to_c443": 27.422260284423828,
+      "dist_to_catalytic": 25.294452667236328,
+      "active_site": false
+    },
+    {
+      "res_num": 107,
+      "res_name": "THR",
+      "change": "T107I",
+      "alleles": "*17",
+      "ss": NaN,
+      "rsa": NaN,
+      "buried": false,
+      "plddt": 82.75,
+      "dist_to_fe": 18.563301839017303,
+      "dist_to_c443": 20.437850952148438,
+      "dist_to_catalytic": 11.547821998596191,
+      "active_site": false
+    },
+    {
+      "res_num": 136,
+      "res_name": "VAL",
+      "change": "V136I",
+      "alleles": "*29",
+      "ss": NaN,
+      "rsa": NaN,
+      "buried": false,
+      "plddt": 92.12,
+      "dist_to_fe": 12.02920508081229,
+      "dist_to_c443": 10.122217178344727,
+      "dist_to_catalytic": 12.58354377746582,
+      "active_site": false
+    },
+    {
+      "res_num": 296,
+      "res_name": "ARG",
+      "change": "R296C",
+      "alleles": "*2,*17,*29",
+      "ss": NaN,
+      "rsa": NaN,
+      "buried": false,
+      "plddt": 94.62000000000002,
+      "dist_to_fe": 17.953169670903193,
+      "dist_to_c443": 19.85222816467285,
+      "dist_to_catalytic": 8.67558479309082,
+      "active_site": false
+    },
+    {
+      "res_num": 338,
+      "res_name": "VAL",
+      "change": "V338M",
+      "alleles": "*29",
+      "ss": NaN,
+      "rsa": NaN,
+      "buried": false,
+      "plddt": 98.18999999999998,
+      "dist_to_fe": 30.039355038328175,
+      "dist_to_c443": 30.133609771728516,
+      "dist_to_catalytic": 36.760650634765625,
+      "active_site": false
+    },
+    {
+      "res_num": 443,
+      "res_name": "CYS",
+      "change": "C443Y",
+      "alleles": "break-it",
+      "ss": NaN,
+      "rsa": NaN,
+      "buried": false,
+      "plddt": 96.0,
+      "dist_to_fe": 4.7311243090826185,
+      "dist_to_c443": 0.0,
+      "dist_to_catalytic": 9.281980514526367,
+      "active_site": true
+    },
+    {
+      "res_num": 486,
+      "res_name": "SER",
+      "change": "S486T",
+      "alleles": "*2,*17,*29,*10",
+      "ss": NaN,
+      "rsa": NaN,
+      "buried": false,
+      "plddt": 94.0,
+      "dist_to_fe": 14.828040014947774,
+      "dist_to_c443": 18.498825073242188,
+      "dist_to_catalytic": 9.317758560180664,
+      "active_site": true
+    }
+  ],
+  "strain": {
+    "primary_mean_masked": {
+      "*2": 0.0306471494968193,
+      "*10": 0.013728790075081035,
+      "*17": 0.028913491535204307,
+      "*29": 0.04586045509500963,
+      "C443Y": 0.013069820435402054
+    },
+    "ensemble_mean": {
+      "*2": 0.010242217835918627,
+      "*10": 0.008404148629615239,
+      "*17": 0.010715234611081795,
+      "*29": 0.01239283277058981,
+      "C443Y": 0.009226194902546706
+    },
+    "at_substitution_sites_mean": {
+      "*2": 0.05048487035588975,
+      "*17": 0.05556012972827005,
+      "*29": 0.037671408598099615,
+      "*10": 0.02470388940003082,
+      "C443Y": 0.01721234136795302
+    },
+    "star1_self_strain": {
+      "mean": 0.027793934924684578,
+      "sd": 0.051209320217310075,
+      "p95": 0.06948362905487751,
+      "n_comparisons": 4
+    }
+  },
+  "nested_residuals": {
+    "*17 - *2": {
+      "isolates": "T107I",
+      "mean": -0.0017336579616149862,
+      "sd": 0.01249079595791151,
+      "max": 0.08790806155850299,
+      "max_at_residue": 411,
+      "fraction_above_self_strain_p95": 0.004098360655737705
+    },
+    "*29 - *2": {
+      "isolates": "V136I + V338M",
+      "mean": 0.015213305598190336,
+      "sd": 0.08951720048069353,
+      "max": 0.7988562410888306,
+      "max_at_residue": 28,
+      "fraction_above_self_strain_p95": 0.05122950819672131
+    }
+  },
+  "active_site_geometry": {
+    "2F9Q (crystal, apo)": {
+      "C443-D301_CA_A": 11.7441,
+      "F120-F483_centroid_A": 9.3591,
+      "dC443_D301_vs_star1": -0.2647,
+      "dF120_F483_vs_star1": 2.4819
+    },
+    "3QM4 (crystal, prinomastat)": {
+      "C443-D301_CA_A": 11.8964,
+      "F120-F483_centroid_A": 6.9973,
+      "dC443_D301_vs_star1": -0.1124,
+      "dF120_F483_vs_star1": 0.12
+    },
+    "3TBG (crystal, thioridazine)": {
+      "C443-D301_CA_A": 11.9138,
+      "F120-F483_centroid_A": 9.181,
+      "dC443_D301_vs_star1": -0.0949,
+      "dF120_F483_vs_star1": 2.3038
+    },
+    "*1": {
+      "C443-D301_CA_A": 12.0087,
+      "F120-F483_centroid_A": 6.8772,
+      "dC443_D301_vs_star1": 0.0,
+      "dF120_F483_vs_star1": 0.0
+    },
+    "*2": {
+      "C443-D301_CA_A": 12.0705,
+      "F120-F483_centroid_A": 6.6116,
+      "dC443_D301_vs_star1": 0.0618,
+      "dF120_F483_vs_star1": -0.2657
+    },
+    "*10": {
+      "C443-D301_CA_A": 12.0624,
+      "F120-F483_centroid_A": 6.6398,
+      "dC443_D301_vs_star1": 0.0536,
+      "dF120_F483_vs_star1": -0.2374
+    },
+    "*17": {
+      "C443-D301_CA_A": 12.0533,
+      "F120-F483_centroid_A": 6.6295,
+      "dC443_D301_vs_star1": 0.0446,
+      "dF120_F483_vs_star1": -0.2478
+    },
+    "*29": {
+      "C443-D301_CA_A": 12.0466,
+      "F120-F483_centroid_A": 6.5893,
+      "dC443_D301_vs_star1": 0.0379,
+      "dF120_F483_vs_star1": -0.2879
+    },
+    "C443Y": {
+      "C443-D301_CA_A": 12.0517,
+      "F120-F483_centroid_A": 6.9536,
+      "dC443_D301_vs_star1": 0.043,
+      "dF120_F483_vs_star1": 0.0764
+    }
+  },
+  "active_site_geometry_vs_crystals": {
+    "C443-D301_CA_A": {
+      "crystal_min": 11.744050025939941,
+      "crystal_max": 11.913827896118164,
+      "crystal_values": {
+        "2F9Q (crystal, apo)": 11.744050025939941,
+        "3QM4 (crystal, prinomastat)": 11.896363258361816,
+        "3TBG (crystal, thioridazine)": 11.913827896118164
+      },
+      "star1_model": 12.0087251663208,
+      "star1_minus_crystal_mean": 0.15731143951416016
+    },
+    "F120-F483_centroid_A": {
+      "crystal_min": 6.997296333312988,
+      "crystal_max": 9.359125137329102,
+      "crystal_values": {
+        "2F9Q (crystal, apo)": 9.359125137329102,
+        "3QM4 (crystal, prinomastat)": 6.997296333312988,
+        "3TBG (crystal, thioridazine)": 9.181017875671387
+      },
+      "star1_model": 6.877249717712402,
+      "star1_minus_crystal_mean": -1.6352300643920898
+    }
+  },
+  "geometry_star1_spread": {
+    "C443-D301_CA_A": {
+      "values": [
+        12.0087251663208,
+        12.021328926086426,
+        12.045857429504395,
+        11.965898513793945,
+        11.90035629272461
+      ],
+      "sd": 0.05110144519223029,
+      "range": 0.14550113677978516
+    },
+    "F120-F483_centroid_A": {
+      "values": [
+        6.877249717712402,
+        6.771615505218506,
+        6.894167900085449,
+        6.965449810028076,
+        7.32655668258667
+      ],
+      "sd": 0.19016736813527552,
+      "range": 0.5549411773681641
+    }
+  },
+  "heme_fe_crosscheck": {
+    "route_2f9q_fe_to_c443_ca_A": 4.7311243090826185,
+    "route_3tbg_fe_to_c443_ca_A": 3.9864858995521404,
+    "disagreement_between_routes_A": 0.7595705702709252,
+    "n_residues_3tbg": 464,
+    "rmsd_star1_vs_3tbg_A": 1.4080124717194684,
+    "part0_fe_to_sg_measured_A": {
+      "2F9Q": 2.431,
+      "3TBG": 2.388
+    }
+  },
+  "ca_rmsd_vs_star1_A": {
+    "*2": 1.165441852240877,
+    "*10": 0.28243062799969615,
+    "*17": 1.15170580151038,
+    "*29": 2.220903554050396,
+    "C443Y": 0.35213878913064434
+  },
+  "star1_model_to_model_null": {
+    "n_pairs": 10,
+    "mean": 0.6997600566393503,
+    "sd": 0.3411750692650145,
+    "max": 1.168820322981425,
+    "p95": 1.1567934958770572
+  },
+  "proline_control": {
+    "status": "blocked: no DSSP",
+    "chosen": null,
+    "n_candidates": 0
+  },
+  "gate1": {
+    "passes": false,
+    "strain_branch": {
+      "*17": {
+        "excess_over_star2": 0.005075259372380299,
+        "noise_reference": 0.027793934924684578,
+        "passes": false
+      },
+      "*29": {
+        "excess_over_star2": -0.012813461757790134,
+        "noise_reference": 0.027793934924684578,
+        "passes": false
+      }
+    },
+    "strain_branch_passes": false,
+    "geometry_branch": {
+      "C443-D301_CA_A|*17-vs-*2": {
+        "difference_A": 0.017244338989257812,
+        "noise_range_A": 0.14550113677978516,
+        "exceeds_noise": false
+      },
+      "C443-D301_CA_A|*29-vs-*2": {
+        "difference_A": 0.023926734924316406,
+        "noise_range_A": 0.14550113677978516,
+        "exceeds_noise": false
+      },
+      "F120-F483_centroid_A|*17-vs-*2": {
+        "difference_A": 0.017867088317871094,
+        "noise_range_A": 0.5549411773681641,
+        "exceeds_noise": false
+      },
+      "F120-F483_centroid_A|*29-vs-*2": {
+        "difference_A": 0.022233963012695312,
+        "noise_range_A": 0.5549411773681641,
+        "exceeds_noise": false
+      }
+    },
+    "geometry_branch_passes": false,
+    "walkthrough_extra_clause_not_in_contract": {
+      "*17": {
+        "excess_over_star10": 0.030856240328239228,
+        "exceeds_noise": true
+      },
+      "*29": {
+        "excess_over_star10": 0.012967519198068794,
+        "exceeds_noise": false
+      }
+    },
+    "confirmatory": false,
+    "note": "Qualitative; no p-value; excluded from Gate 10."
+  },
+  "gate2": {
+    "passes": true,
+    "open_to_closed_rmsd_A": 2.404017099476192,
+    "n_common_ca": 454,
+    "threshold_A": 0.1202008549738096,
+    "largest_allele_effect_A": 2.220903554050396,
+    "largest_allele_effect_which": "*29",
+    "calibration_ratio": 0.9238301817962551,
+    "confirmatory": false,
+    "numerator_source": "Part 2 structural effect (Part 4 not run)"
+  },
+  "gate3": {
+    "computed": false,
+    "confirmatory": false,
+    "reason": "MSA depth ladder requires GPU ColabFold runs (kaggle_arm1_null_msa.ipynb)"
+  },
+  "gate4": {
+    "primary": {
+      "n_alleles": 4,
+      "alleles": [
+        "*2",
+        "*17",
+        "*29",
+        "*10"
+      ],
+      "f_stat": 9.361533294506277,
+      "df_num": 1,
+      "df_denom": 1,
+      "p": 0.20110137615302384,
+      "fires_own_threshold": false,
+      "r2_model1": 0.6868773209126057,
+      "r2_model2": 0.9697802757383974,
+      "ssr_model1": 0.00016211141961364794,
+      "ssr_model2": 1.5645504869399976e-05,
+      "beta_n_subs": 0.011889984842831174,
+      "beta_cpic_function": 0.01900628325530483,
+      "data": {
+        "n_subs": {
+          "*2": 2.0,
+          "*17": 3.0,
+          "*29": 4.0,
+          "*10": 2.0
+        },
+        "cpic_function": {
+          "*2": 1.0,
+          "*17": 0.5,
+          "*29": 0.5,
+          "*10": 0.1
+        },
+        "mean_strain": {
+          "*2": 0.0306471494968193,
+          "*17": 0.028913491535204307,
+          "*29": 0.04586045509500963,
+          "*10": 0.013728790075081035
+        }
+      }
+    },
+    "secondary_ensemble": {
+      "n_alleles": 4,
+      "alleles": [
+        "*2",
+        "*17",
+        "*29",
+        "*10"
+      ],
+      "f_stat": 277.861745740868,
+      "df_num": 1,
+      "df_denom": 1,
+      "p": 0.038145697269527955,
+      "fires_own_threshold": false,
+      "r2_model1": 0.7889197663257771,
+      "r2_model2": 0.9992430649348715,
+      "ssr_model1": 1.704074106171252e-06,
+      "ssr_model2": 6.110820620605169e-09,
+      "beta_n_subs": 0.0015776566044747413,
+      "beta_cpic_function": 0.0020464119393096628,
+      "data": {
+        "n_subs": {
+          "*2": 2.0,
+          "*17": 3.0,
+          "*29": 4.0,
+          "*10": 2.0
+        },
+        "cpic_function": {
+          "*2": 1.0,
+          "*17": 0.5,
+          "*29": 0.5,
+          "*10": 0.1
+        },
+        "mean_strain": {
+          "*2": 0.010242217835918627,
+          "*17": 0.010715234611081795,
+          "*29": 0.01239283277058981,
+          "*10": 0.008404148629615239
+        }
+      }
+    },
+    "secondary_substitution_sites": {
+      "n_alleles": 4,
+      "alleles": [
+        "*2",
+        "*17",
+        "*29",
+        "*10"
+      ],
+      "f_stat": 1.2418514159509473,
+      "df_num": 1,
+      "df_denom": 1,
+      "p": 0.46559370163680175,
+      "fires_own_threshold": false,
+      "r2_model1": 0.013340225768771585,
+      "r2_model2": 0.559890647876542,
+      "ssr_model1": 0.0005660645966668345,
+      "ssr_model2": 0.0002524987127332529,
+      "beta_n_subs": 0.002426704186333565,
+      "beta_cpic_function": 0.027809508662209367,
+      "data": {
+        "n_subs": {
+          "*2": 2.0,
+          "*17": 3.0,
+          "*29": 4.0,
+          "*10": 2.0
+        },
+        "cpic_function": {
+          "*2": 1.0,
+          "*17": 0.5,
+          "*29": 0.5,
+          "*10": 0.1
+        },
+        "mean_strain": {
+          "*2": 0.05048487035588975,
+          "*17": 0.05556012972827005,
+          "*29": 0.037671408598099615,
+          "*10": 0.02470388940003082
+        }
+      }
+    },
+    "confirmatory": true,
+    "p_for_gate10": 0.20110137615302384
+  },
+  "pvalues_for_gate10": {
+    "gate4_arm1_ftest": 0.20110137615302384
+  },
+  "figures": [
+    "wp1/strain_profiles.png",
+    "wp1/nested_residual_profiles.png",
+    "wp1/strain_profiles_ensemble.png"
+  ],
+  "verdict": "C",
+  "verdict_label": "Wrong instrument",
+  "verdict_detail": "An effect of 92.38% of the open-to-closed shift is present, but it is not shown to be function-specific once substitution count is controlled for (Gate 4 p=0.2011, threshold p<0.01). With n=4 alleles this is an underpowered test, so Verdict C here means 'not demonstrated to be function-specific', NOT 'demonstrated to be driven by substitution count'.",
+  "mandatory_caveats": [
+    "Gate 4 has n=4 alleles and 1 denominator degree of freedom. The test was pre-registered at this size; a non-significant p-value is an underpowered result, not evidence for the null.",
+    "Gate 3 was not computed here: the MSA depth ladder needs fresh ColabFold runs (kaggle_arm1_null_msa.ipynb). Gate 3 is NOT one of the six confirmatory tests, so Gate 10 is unaffected.",
+    "The null distribution used here comes from the five ranked models already on disk (10 pairs), not the pre-registered 25-model dropout null. It is reported as such and the dropout null remains outstanding.",
+    "DSSP was unavailable (failed: Exception): secondary structure, solvent accessibility and the buried-helix proline control are missing. Gates 1, 2 and 4 do not depend on them."
+  ]
+}

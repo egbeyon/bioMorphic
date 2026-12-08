@@ -1,0 +1,6513 @@
+{
+  "generated": "2026-12-06",
+  "pharmvar_release": "6.2.29",
+  "pharmvar_archive": "data\\pharmvar_archive\\CYP2D6-current.zip",
+  "cpic_api": "https://api.cpicpgx.org/v1",
+  "sizes": {
+    "pharmvar_core_alleles": 172,
+    "cpic_alleles": 208,
+    "union": 208,
+    "missense_only": 120,
+    "single_missense": 46,
+    "function_assigned": 97,
+    "has_ancestry_freq": 143,
+    "SET_A_ancestry_gap": 143,
+    "SET_B_benchmark": 77,
+    "SET_C_unassigned_with_freq": 66,
+    "SET_B_missense_only": 28
+  },
+  "evidence_fields": {
+    "n_assigned": 97,
+    "strength_counts_assigned": {
+      "limited": 69,
+      "moderate": 12,
+      "None": 11,
+      "strong": 4,
+      "definitive": 1
+    },
+    "n_strength_null": 11,
+    "citations_min": 0,
+    "citations_median": 2,
+    "citations_max": 18,
+    "n_zero_citations": 15
+  },
+  "cpic_status_counts_all": {
+    "Decreased function": 25,
+    "Uncertain function": 53,
+    "No function": 48,
+    "None": 25,
+    "Normal function": 16,
+    "Unknown function": 33,
+    "Increased function": 8
+  },
+  "cpic_status_counts_with_ancestry_freq": {
+    "Decreased function": 18,
+    "Uncertain function": 33,
+    "No function": 40,
+    "Normal function": 13,
+    "Unknown function": 29,
+    "Increased function": 6,
+    "None": 4
+  },
+  "alleles_per_biogeographic_group": {
+    "European": 86,
+    "Sub-Saharan African": 63,
+    "African American/Afro-Caribbean": 60,
+    "East Asian": 56,
+    "Central/South Asian": 50,
+    "Other": 46,
+    "American": 34,
+    "Latino": 31,
+    "Near Eastern": 26,
+    "Oceanian": 15
+  },
+  "unassigned_per_biogeographic_group": {
+    "European": 33,
+    "Other": 25,
+    "Sub-Saharan African": 25,
+    "Central/South Asian": 19,
+    "African American/Afro-Caribbean": 18,
+    "East Asian": 11,
+    "Near Eastern": 5,
+    "American": 4,
+    "Oceanian": 2,
+    "Latino": 1
+  },
+  "cohort": {
+    "41": {
+      "allele": "*41",
+      "missense": [
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "splice_defect"
+      ],
+      "n_missense": 2,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.25",
+      "cpic_strength": "strong",
+      "cpic_strength_raw": "Strong",
+      "cpic_strength_ordinal": 4,
+      "cpic_citations": [
+        "11037799",
+        "15289790",
+        "17001295",
+        "17112815",
+        "19364831"
+      ],
+      "cpic_n_citations": 5,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.149,
+        "American": 0.1123,
+        "Central/South Asian": 0.1531,
+        "East Asian": 0.0654,
+        "European": 0.23,
+        "Latino": 0.09,
+        "Near Eastern": 0.29,
+        "Oceanian": 0.067,
+        "Sub-Saharan African": 0.253
+      },
+      "n_ancestry_groups": 9,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "71": {
+      "allele": "*71",
+      "missense": [
+        "G42E"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "East Asian": 0.015,
+        "Oceanian": 0.089,
+        "European": 2.66439e-06,
+        "Other": 0.000292626
+      },
+      "n_ancestry_groups": 4,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "3": {
+      "allele": "*3",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [
+        "R259fs"
+      ],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "2211621"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.01,
+        "American": 0.006,
+        "Central/South Asian": 0.006,
+        "East Asian": 0.0003,
+        "European": 0.035,
+        "Latino": 0.0789,
+        "Near Eastern": 0.02,
+        "Oceanian": 0.009,
+        "Sub-Saharan African": 0.0303,
+        "Other": 0.00380414
+      },
+      "n_ancestry_groups": 10,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "180": {
+      "allele": "*180",
+      "missense": [
+        "S70R"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "K281del"
+      ],
+      "n_missense": 1,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "179": {
+      "allele": "*179",
+      "missense": [
+        "A122S",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "162": {
+      "allele": "*162",
+      "missense": [
+        "E410K",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Sub-Saharan African": 0.00052
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "2": {
+      "allele": "*2",
+      "missense": [
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 2,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Normal function",
+      "cpic_activity": "1.0",
+      "cpic_strength": "moderate",
+      "cpic_strength_raw": "Moderate",
+      "cpic_strength_ordinal": 3,
+      "cpic_citations": [
+        "7903454",
+        "11037799",
+        "11266079",
+        "12915955",
+        "18784265",
+        "20456744",
+        "24647041",
+        "25469868",
+        "26310775",
+        "26542054",
+        "26652007",
+        "26937172",
+        "26968424",
+        "27203132",
+        "27251229",
+        "27354764",
+        "27538917",
+        "30366777"
+      ],
+      "cpic_n_citations": 18,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.287,
+        "American": 0.3645,
+        "Central/South Asian": 0.383,
+        "East Asian": 0.4271,
+        "European": 0.4063,
+        "Latino": 0.456,
+        "Near Eastern": 0.353,
+        "Oceanian": 0.141,
+        "Sub-Saharan African": 0.4
+      },
+      "n_ancestry_groups": 9,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "6": {
+      "allele": "*6",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [
+        "W152fs"
+      ],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "strong",
+      "cpic_strength_raw": "Strong",
+      "cpic_strength_ordinal": 4,
+      "cpic_citations": [
+        "10022755",
+        "7894499",
+        "7951238",
+        "7868129"
+      ],
+      "cpic_n_citations": 4,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.006,
+        "American": 0.042,
+        "Central/South Asian": 0.00130058,
+        "East Asian": 0.005,
+        "European": 0.0301,
+        "Latino": 0.012,
+        "Near Eastern": 0.025,
+        "Other": 0.00370659
+      },
+      "n_ancestry_groups": 8,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "100": {
+      "allele": "*100",
+      "missense": [
+        "P34S",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "S288fs"
+      ],
+      "n_missense": 2,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "23394389"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "Central/South Asian": 0.003
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "55": {
+      "allele": "*55",
+      "missense": [
+        "K404Q",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.5",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "18784265",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 3,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "East Asian": 0.0017
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "63": {
+      "allele": "*63",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "East Asian": 0.0003
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "25": {
+      "allele": "*25",
+      "missense": [
+        "R343G"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "28": {
+      "allele": "*28",
+      "missense": [
+        "Q151E",
+        "R296C",
+        "S486T",
+        "V7M"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 4,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "American": 0.0027,
+        "East Asian": 0.0003,
+        "European": 0.005,
+        "African American/Afro-Caribbean": 0.000519211,
+        "Central/South Asian": 0.000289017,
+        "Other": 0.00126805
+      },
+      "n_ancestry_groups": 6,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "140": {
+      "allele": "*140",
+      "missense": [
+        "L230F"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "European": 1.06576e-05
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "97": {
+      "allele": "*97",
+      "missense": [
+        "F457L"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "25469868",
+        "26310775",
+        "26666748",
+        "26544071",
+        "26406933",
+        "27109434",
+        "27097346",
+        "27016952",
+        "26542054",
+        "26937172",
+        "26968424",
+        "27203132",
+        "27251229",
+        "27354764",
+        "27538917"
+      ],
+      "cpic_n_citations": 15,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "139": {
+      "allele": "*139",
+      "missense": [
+        "R365H"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Central/South Asian": 0.001,
+        "Sub-Saharan African": 0.001,
+        "African American/Afro-Caribbean": 0.000259605
+      },
+      "n_ancestry_groups": 3,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "176": {
+      "allele": "*176",
+      "missense": [
+        "M279K"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "68+*2": {
+      "allele": "*68+*2",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Normal function",
+      "cpic_activity": "1.0",
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": true,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "129": {
+      "allele": "*129",
+      "missense": [
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [
+        "W128X"
+      ],
+      "other_impact": [],
+      "n_missense": 2,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "32759992"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "Central/South Asian": 0.000144509
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "160": {
+      "allele": "*160",
+      "missense": [
+        "H94R",
+        "L91M",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 4,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Sub-Saharan African": 0.00052,
+        "Central/South Asian": 0.000433526
+      },
+      "n_ancestry_groups": 2,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "43": {
+      "allele": "*43",
+      "missense": [
+        "R26H"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.011,
+        "Central/South Asian": 0.01,
+        "East Asian": 0.005,
+        "European": 0.001,
+        "Near Eastern": 0.003,
+        "Oceanian": 0.002,
+        "Sub-Saharan African": 0.0205,
+        "Other": 0.00234101
+      },
+      "n_ancestry_groups": 8,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "94": {
+      "allele": "*94",
+      "missense": [
+        "D337G",
+        "P34S",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "25469868",
+        "26310775",
+        "26666748",
+        "26544071",
+        "26406933",
+        "27109434",
+        "27097346",
+        "27016952",
+        "26542054",
+        "26937172",
+        "26968424",
+        "27203132",
+        "27251229",
+        "27354764",
+        "27538917"
+      ],
+      "cpic_n_citations": 15,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "East Asian": 0.000784929
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "43x2": {
+      "allele": "*43x2",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "American": 0.001,
+        "Sub-Saharan African": 0.001
+      },
+      "n_ancestry_groups": 2,
+      "has_ancestry_freq": true,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "83": {
+      "allele": "*83",
+      "missense": [
+        "P469A",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "_A482S",
+        "_F481V",
+        "_G479R",
+        "_H478S",
+        "_T470A"
+      ],
+      "n_missense": 2,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "22111604"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "36+*10x2": {
+      "allele": "*36+*10x2",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.5",
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": true,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "19": {
+      "allele": "*19",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [
+        "T256fs"
+      ],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "9241659"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "European": 0.0109,
+        "Oceanian": 0.0036,
+        "Central/South Asian": 0.000722543
+      },
+      "n_ancestry_groups": 3,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "182": {
+      "allele": "*182",
+      "missense": [
+        "R296C",
+        "R343W",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "84": {
+      "allele": "*84",
+      "missense": [
+        "P267H",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "28290770"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.003,
+        "Sub-Saharan African": 0.00161943,
+        "Central/South Asian": 0.000144509,
+        "European": 2.13151e-05,
+        "Other": 0.000292626
+      },
+      "n_ancestry_groups": 5,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "95": {
+      "allele": "*95",
+      "missense": [
+        "P34S",
+        "R388H",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "25469868",
+        "26310775",
+        "26666748",
+        "26544071",
+        "26406933",
+        "27109434",
+        "27097346",
+        "27016952",
+        "26542054",
+        "26937172",
+        "26968424",
+        "27203132",
+        "27251229",
+        "27354764",
+        "27538917"
+      ],
+      "cpic_n_citations": 15,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "European": 1.59864e-05
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "88": {
+      "allele": "*88",
+      "missense": [
+        "S486T",
+        "V104A"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 2,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "25469868",
+        "26310775",
+        "26666748",
+        "26544071",
+        "26406933",
+        "27109434",
+        "27097346",
+        "27016952",
+        "26542054",
+        "26937172",
+        "26968424",
+        "27203132",
+        "27251229",
+        "27354764",
+        "27538917"
+      ],
+      "cpic_n_citations": 15,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "European": 2.66439e-06
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "137": {
+      "allele": "*137",
+      "missense": [
+        "R497H"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "32759992"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "East Asian": 0.000784929
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "38": {
+      "allele": "*38",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [
+        "T272fs"
+      ],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "9918137"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": true,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "13+*2": {
+      "allele": "*13+*2",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Normal function",
+      "cpic_activity": "1.0",
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": true,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "148": {
+      "allele": "*148",
+      "missense": [
+        "E410K",
+        "R26H",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 4,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "90": {
+      "allele": "*90",
+      "missense": [
+        "K147R"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "25469868",
+        "26310775",
+        "26666748",
+        "26544071",
+        "26406933",
+        "27109434",
+        "27097346",
+        "27016952",
+        "26542054",
+        "26937172",
+        "26968424",
+        "27203132",
+        "27251229",
+        "27354764",
+        "27538917"
+      ],
+      "cpic_n_citations": 15,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "36x2+*10": {
+      "allele": "*36x2+*10",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.25",
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": true,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "112": {
+      "allele": "*112",
+      "missense": [
+        "S488F"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "31368850"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Central/South Asian": 0.00245665,
+        "European": 1.3322e-05,
+        "Other": 0.00048771
+      },
+      "n_ancestry_groups": 3,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "101": {
+      "allele": "*101",
+      "missense": [
+        "P34S",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "M321fs"
+      ],
+      "n_missense": 2,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "23394389"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "Central/South Asian": 0.003
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "15": {
+      "allele": "*15",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [
+        "L47fs"
+      ],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "8807669"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "American": 0.006,
+        "East Asian": 0.0037,
+        "European": 0.0161,
+        "Sub-Saharan African": 0.0057
+      },
+      "n_ancestry_groups": 4,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "4x\u22653": {
+      "allele": "*4x\u22653",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "moderate",
+      "cpic_strength_raw": "Moderate",
+      "cpic_strength_ordinal": 3,
+      "cpic_citations": [
+        "10022755",
+        "12152006",
+        "26602992"
+      ],
+      "cpic_n_citations": 3,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.001,
+        "Sub-Saharan African": 0.001
+      },
+      "n_ancestry_groups": 2,
+      "has_ancestry_freq": true,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "154": {
+      "allele": "*154",
+      "missense": [
+        "R296C",
+        "R441H",
+        "S486T",
+        "T107I"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 4,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Sub-Saharan African": 0.00052
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "62": {
+      "allele": "*62",
+      "missense": [
+        "R441C"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "17460029",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 3,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.000778816,
+        "European": 4.79591e-05
+      },
+      "n_ancestry_groups": 2,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "2x\u22653": {
+      "allele": "*2x\u22653",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Increased function",
+      "cpic_activity": "\u22653.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "7616439",
+        "7903454",
+        "8764380"
+      ],
+      "cpic_n_citations": 3,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "East Asian": 0.001,
+        "European": 0.001,
+        "Latino": 0.0005,
+        "Sub-Saharan African": 0.003
+      },
+      "n_ancestry_groups": 4,
+      "has_ancestry_freq": true,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "115": {
+      "allele": "*115",
+      "missense": [
+        "N285S"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "K281del"
+      ],
+      "n_missense": 1,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "European": 2.66439e-05
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "35x2": {
+      "allele": "*35x2",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Increased function",
+      "cpic_activity": "2.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "9511177"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.0001,
+        "American": 0.001,
+        "European": 0.009,
+        "Latino": 0.002
+      },
+      "n_ancestry_groups": 4,
+      "has_ancestry_freq": true,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "14": {
+      "allele": "*14",
+      "missense": [
+        "G169R",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.5",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "18784265",
+        "19364831",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 4,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "East Asian": 0.01,
+        "European": 2.66439e-06,
+        "Other": 0.000585252
+      },
+      "n_ancestry_groups": 3,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "91": {
+      "allele": "*91",
+      "missense": [
+        "C161S",
+        "R296C"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "splice_defect"
+      ],
+      "n_missense": 2,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.25",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "25469868",
+        "26310775",
+        "26666748",
+        "26544071",
+        "26406933",
+        "27109434",
+        "27097346",
+        "27016952",
+        "26542054",
+        "26937172",
+        "26968424",
+        "27203132",
+        "27251229",
+        "27354764",
+        "27538917"
+      ],
+      "cpic_n_citations": 15,
+      "function_assigned": true,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "136": {
+      "allele": "*136",
+      "missense": [
+        "P430L",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "32759992"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.000259605,
+        "European": 1.59864e-05,
+        "Other": 9.75419e-05
+      },
+      "n_ancestry_groups": 3,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "12": {
+      "allele": "*12",
+      "missense": [
+        "G42R",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "8655150",
+        "9241659",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 4,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.002,
+        "American": 0.042,
+        "European": 0.001,
+        "Sub-Saharan African": 0.0026
+      },
+      "n_ancestry_groups": 4,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "36x2": {
+      "allele": "*36x2",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "12439227"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.0001,
+        "East Asian": 0.007,
+        "Latino": 0.0005
+      },
+      "n_ancestry_groups": 3,
+      "has_ancestry_freq": true,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "169": {
+      "allele": "*169",
+      "missense": [
+        "V402L"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "44": {
+      "allele": "*44",
+      "missense": [
+        "R28C"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "splice_defect"
+      ],
+      "n_missense": 1,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "15618746"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "East Asian": 0.006
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "27": {
+      "allele": "*27",
+      "missense": [
+        "E410K"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Normal function",
+      "cpic_activity": "1.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "18784265",
+        "18838503",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 4,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.003,
+        "American": 0.003,
+        "East Asian": 0.0038,
+        "Near Eastern": 0.007,
+        "Sub-Saharan African": 0.0051,
+        "European": 2.66439e-06
+      },
+      "n_ancestry_groups": 6,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "147": {
+      "allele": "*147",
+      "missense": [
+        "P34S",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "174_175insFRP"
+      ],
+      "n_missense": 2,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "144": {
+      "allele": "*144",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [
+        "splice_defect"
+      ],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "33998274"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "East Asian": 0.001
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "171": {
+      "allele": "*171",
+      "missense": [
+        "R296C",
+        "S486T",
+        "V119M",
+        "V136I",
+        "V338M"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 5,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.000259605,
+        "Sub-Saharan African": 0.000404858,
+        "Other": 9.75419e-05
+      },
+      "n_ancestry_groups": 3,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "85": {
+      "allele": "*85",
+      "missense": [
+        "H478Q",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "13+*68x2+*4": {
+      "allele": "*13+*68x2+*4",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": true,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "173": {
+      "allele": "*173",
+      "missense": [
+        "R64H"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "124": {
+      "allele": "*124",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [
+        "L395fs"
+      ],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "European": 2.66439e-06
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "106": {
+      "allele": "*106",
+      "missense": [
+        "E418K"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "26937359",
+        "23897164"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "American": 0.001,
+        "Sub-Saharan African": 0.015,
+        "African American/Afro-Caribbean": 0.00778816,
+        "European": 1.06576e-05,
+        "Other": 0.00126805
+      },
+      "n_ancestry_groups": 5,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "92": {
+      "allele": "*92",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [
+        "L220fs"
+      ],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "25469868",
+        "26310775",
+        "26666748",
+        "26544071",
+        "26406933",
+        "27109434",
+        "27097346",
+        "27016952",
+        "26542054",
+        "26937172",
+        "26968424",
+        "27203132",
+        "27251229",
+        "27354764",
+        "27538917"
+      ],
+      "cpic_n_citations": 15,
+      "function_assigned": true,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "107": {
+      "allele": "*107",
+      "missense": [
+        "V136M"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "151": {
+      "allele": "*151",
+      "missense": [
+        "N175S"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "105": {
+      "allele": "*105",
+      "missense": [
+        "F366S",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Near Eastern": 0.006
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "41x2": {
+      "allele": "*41x2",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.5",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "11037799",
+        "15289790",
+        "17001295",
+        "17112815",
+        "19364831"
+      ],
+      "cpic_n_citations": 5,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.012,
+        "Central/South Asian": 0.003,
+        "East Asian": 0.002,
+        "European": 0.0027,
+        "Latino": 0.0002,
+        "Near Eastern": 0.008,
+        "Sub-Saharan African": 0.0057
+      },
+      "n_ancestry_groups": 7,
+      "has_ancestry_freq": true,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "29x2": {
+      "allele": "*29x2",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Normal function",
+      "cpic_activity": "1.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "11470994",
+        "11823760"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.0068,
+        "Latino": 0.0002,
+        "Sub-Saharan African": 0.003
+      },
+      "n_ancestry_groups": 3,
+      "has_ancestry_freq": true,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "125": {
+      "allele": "*125",
+      "missense": [
+        "R296C",
+        "R450H",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.003,
+        "Sub-Saharan African": 0.003,
+        "European": 2.66439e-06,
+        "Other": 0.000195084
+      },
+      "n_ancestry_groups": 4,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "128": {
+      "allele": "*128",
+      "missense": [
+        "R296C",
+        "S486T",
+        "V68G"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "32759992"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "45": {
+      "allele": "*45",
+      "missense": [
+        "E155K",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Normal function",
+      "cpic_activity": "1.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "15768052",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 3,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.0677,
+        "American": 0.003,
+        "Sub-Saharan African": 0.0577,
+        "European": 1.06576e-05,
+        "Other": 0.00263363
+      },
+      "n_ancestry_groups": 5,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "52": {
+      "allele": "*52",
+      "missense": [
+        "E418K",
+        "P34S",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.25",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "24647041",
+        "19364831",
+        "23897164",
+        "30366777"
+      ],
+      "cpic_n_citations": 4,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "East Asian": 0.01,
+        "Sub-Saharan African": 0.0077,
+        "African American/Afro-Caribbean": 0.000519211,
+        "European": 3.19727e-05,
+        "Other": 0.000780336
+      },
+      "n_ancestry_groups": 5,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "26": {
+      "allele": "*26",
+      "missense": [
+        "I369T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "18838503",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 3,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "164": {
+      "allele": "*164",
+      "missense": [
+        "S486T",
+        "V136I"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 2,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.000259605
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "165": {
+      "allele": "*165",
+      "missense": [
+        "R173H",
+        "R296C",
+        "S486T",
+        "V136I",
+        "V338M"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 5,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "150": {
+      "allele": "*150",
+      "missense": [
+        "L213S",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "E211fs"
+      ],
+      "n_missense": 2,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "European": 2.66439e-06
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "110": {
+      "allele": "*110",
+      "missense": [
+        "G445R"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "31368850"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Central/South Asian": 0.000289017
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "28x2": {
+      "allele": "*28x2",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "13+*1x2": {
+      "allele": "*13+*1x2",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Increased function",
+      "cpic_activity": "2.0",
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": true,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "6x2": {
+      "allele": "*6x2",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "7894499",
+        "7951238"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.0068,
+        "Latino": 0.0018
+      },
+      "n_ancestry_groups": 2,
+      "has_ancestry_freq": true,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "60": {
+      "allele": "*60",
+      "missense": [],
+      "nonsense": [
+        "S183X"
+      ],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "19364831"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "East Asian": 0.0074
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "172": {
+      "allele": "*172",
+      "missense": [
+        "G113R",
+        "R296C",
+        "S486T",
+        "V11M"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 4,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "7": {
+      "allele": "*7",
+      "missense": [
+        "H324P"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "7845481",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 3,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.002,
+        "American": 0.02,
+        "Central/South Asian": 0.01,
+        "East Asian": 0.0003,
+        "European": 0.004,
+        "Near Eastern": 0.005,
+        "Other": 0.000780336
+      },
+      "n_ancestry_groups": 7,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "146": {
+      "allele": "*146",
+      "missense": [
+        "R26H",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.00181724,
+        "Central/South Asian": 0.000433526,
+        "European": 0.000106576,
+        "Sub-Saharan African": 0.00202429,
+        "Other": 0.000585252
+      },
+      "n_ancestry_groups": 5,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "118": {
+      "allele": "*118",
+      "missense": [
+        "T310A"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "96": {
+      "allele": "*96",
+      "missense": [],
+      "nonsense": [
+        "Q424X"
+      ],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "25469868",
+        "26310775",
+        "26666748",
+        "26544071",
+        "26406933",
+        "27109434",
+        "27097346",
+        "27016952",
+        "26542054",
+        "26937172",
+        "26968424",
+        "27203132",
+        "27251229",
+        "27354764",
+        "27538917"
+      ],
+      "cpic_n_citations": 15,
+      "function_assigned": true,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "158": {
+      "allele": "*158",
+      "missense": [
+        "I339L",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "splice_defect"
+      ],
+      "n_missense": 3,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Sub-Saharan African": 0.00208,
+        "African American/Afro-Caribbean": 0.000778816,
+        "European": 2.66439e-06,
+        "Other": 9.75419e-05
+      },
+      "n_ancestry_groups": 4,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "20": {
+      "allele": "*20",
+      "missense": [
+        "L213S",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "L213fs"
+      ],
+      "n_missense": 3,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "10471072"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "East Asian": 0.001
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "167": {
+      "allele": "*167",
+      "missense": [
+        "Q117R"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "32": {
+      "allele": "*32",
+      "missense": [
+        "E410K",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "splice_defect"
+      ],
+      "n_missense": 3,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.25",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "Central/South Asian": 0.002,
+        "European": 0.003,
+        "Sub-Saharan African": 0.0026
+      },
+      "n_ancestry_groups": 3,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "8": {
+      "allele": "*8",
+      "missense": [
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [
+        "G169X"
+      ],
+      "other_impact": [],
+      "n_missense": 2,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "8530011"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "American": 0.006,
+        "European": 0.003,
+        "Central/South Asian": 0.000433526
+      },
+      "n_ancestry_groups": 3,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "51": {
+      "allele": "*51",
+      "missense": [
+        "E334A",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "18784265",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 3,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "East Asian": 0.0023
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "69": {
+      "allele": "*69",
+      "missense": [
+        "P34S",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "splice_defect"
+      ],
+      "n_missense": 3,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "18797858"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "Central/South Asian": 0.0115607,
+        "East Asian": 0.0123,
+        "European": 0.001,
+        "Sub-Saharan African": 0.001,
+        "African American/Afro-Caribbean": 0.00181724
+      },
+      "n_ancestry_groups": 5,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "31": {
+      "allele": "*31",
+      "missense": [
+        "R296C",
+        "R440H",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "moderate",
+      "cpic_strength_raw": "Moderate",
+      "cpic_strength_ordinal": 3,
+      "cpic_citations": [
+        "15726636",
+        "20473659",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 4,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "American": 0.006,
+        "European": 0.0057,
+        "Latino": 0.02
+      },
+      "n_ancestry_groups": 3,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "168": {
+      "allele": "*168",
+      "missense": [
+        "E196K",
+        "G42E"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 2,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "119": {
+      "allele": "*119",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [
+        "splice_defect"
+      ],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.25",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "11037799",
+        "15289790",
+        "17001295",
+        "17112815",
+        "19364831"
+      ],
+      "cpic_n_citations": 5,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "East Asian": 0.001,
+        "African American/Afro-Caribbean": 0.000259605,
+        "Central/South Asian": 0.000289017,
+        "European": 9.59181e-05,
+        "Other": 9.75419e-05
+      },
+      "n_ancestry_groups": 5,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "163": {
+      "allele": "*163",
+      "missense": [
+        "R296C",
+        "S486T",
+        "W128R"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Sub-Saharan African": 0.00052
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "132": {
+      "allele": "*132",
+      "missense": [
+        "N285S",
+        "P34S",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.25",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "32759992"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "European": 0.00010924
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "116": {
+      "allele": "*116",
+      "missense": [
+        "R330P"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "European": 0.000141213,
+        "Other": 9.75419e-05
+      },
+      "n_ancestry_groups": 2,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "10x2": {
+      "allele": "*10x2",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.5",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "15149890"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.02,
+        "East Asian": 0.0132,
+        "European": 0.003,
+        "Latino": 0.0288,
+        "Near Eastern": 0.003
+      },
+      "n_ancestry_groups": 5,
+      "has_ancestry_freq": true,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "93": {
+      "allele": "*93",
+      "missense": [
+        "T249P"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "25469868",
+        "26310775",
+        "26666748",
+        "26544071",
+        "26406933",
+        "27109434",
+        "27097346",
+        "27016952",
+        "26542054",
+        "26937172",
+        "26968424",
+        "27203132",
+        "27251229",
+        "27354764",
+        "27538917"
+      ],
+      "cpic_n_citations": 15,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "54": {
+      "allele": "*54",
+      "missense": [
+        "P34S",
+        "S486T",
+        "T261I"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.5",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "18784265",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 3,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "East Asian": 0.0017,
+        "European": 2.39795e-05
+      },
+      "n_ancestry_groups": 2,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "185": {
+      "allele": "*185",
+      "missense": [
+        "H94R",
+        "L91M"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 2,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "113": {
+      "allele": "*113",
+      "missense": [
+        "G439D"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "31368850"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Central/South Asian": 0.008,
+        "Other": 0.00048771
+      },
+      "n_ancestry_groups": 2,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "174": {
+      "allele": "*174",
+      "missense": [
+        "R330P"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "E4fs"
+      ],
+      "n_missense": 1,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "10": {
+      "allele": "*10",
+      "missense": [
+        "P34S",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 2,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.25",
+      "cpic_strength": "strong",
+      "cpic_strength_raw": "Strong",
+      "cpic_strength_ordinal": 4,
+      "cpic_citations": [
+        "8764380",
+        "11266079",
+        "18784265",
+        "8287064",
+        "24647041",
+        "25469868",
+        "26310775",
+        "26542054",
+        "26652007",
+        "26937172",
+        "26968424",
+        "27203132",
+        "27251229",
+        "27354764",
+        "27538917",
+        "19364831",
+        "30366777",
+        "31647186"
+      ],
+      "cpic_n_citations": 18,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.075,
+        "American": 0.08,
+        "Central/South Asian": 0.203,
+        "East Asian": 0.641,
+        "European": 0.08,
+        "Latino": 0.149,
+        "Near Eastern": 0.145,
+        "Oceanian": 0.333,
+        "Sub-Saharan African": 0.1923
+      },
+      "n_ancestry_groups": 9,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "155": {
+      "allele": "*155",
+      "missense": [
+        "M451I",
+        "R296C",
+        "S486T",
+        "V136I",
+        "V338M"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 5,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Sub-Saharan African": 0.00104
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "145": {
+      "allele": "*145",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [
+        "174_175insFRP"
+      ],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "36x2+*10x2": {
+      "allele": "*36x2+*10x2",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.5",
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": true,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "13": {
+      "allele": "*13",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "8554938"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.003,
+        "American": 0.001,
+        "Central/South Asian": 0.001,
+        "East Asian": 0.0155,
+        "European": 0.002,
+        "Sub-Saharan African": 0.001
+      },
+      "n_ancestry_groups": 6,
+      "has_ancestry_freq": true,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "133": {
+      "allele": "*133",
+      "missense": [
+        "G340R",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "32759992"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "183": {
+      "allele": "*183",
+      "missense": [
+        "R296C",
+        "R329C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "47": {
+      "allele": "*47",
+      "missense": [
+        "P34S",
+        "R25W",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "18784265",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 3,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "East Asian": 0.0023,
+        "European": 2.66439e-06
+      },
+      "n_ancestry_groups": 2,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "135": {
+      "allele": "*135",
+      "missense": [
+        "R296C",
+        "R414C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "32759992"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "European": 7.99318e-06
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "65": {
+      "allele": "*65",
+      "missense": [
+        "P34S",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "East Asian": 0.0325,
+        "African American/Afro-Caribbean": 0.00545171,
+        "Central/South Asian": 0.0115607,
+        "Sub-Saharan African": 0.0109312
+      },
+      "n_ancestry_groups": 4,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "89": {
+      "allele": "*89",
+      "missense": [
+        "L142S"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "25469868",
+        "26310775",
+        "26666748",
+        "26544071",
+        "26406933",
+        "27109434",
+        "27097346",
+        "27016952",
+        "26542054",
+        "26937172",
+        "26968424",
+        "27203132",
+        "27251229",
+        "27354764",
+        "27538917"
+      ],
+      "cpic_n_citations": 15,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "European": 3.73015e-05
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "27x2": {
+      "allele": "*27x2",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Increased function",
+      "cpic_activity": "2.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "18784265",
+        "18838503",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 4,
+      "function_assigned": true,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "152": {
+      "allele": "*152",
+      "missense": [
+        "A226V"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Sub-Saharan African": 0.00052
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "122": {
+      "allele": "*122",
+      "missense": [
+        "V370I"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.003,
+        "Sub-Saharan African": 0.0125506,
+        "East Asian": 0.00156986,
+        "European": 0.00104178,
+        "Other": 0.00224346
+      },
+      "n_ancestry_groups": 5,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "68+*4": {
+      "allele": "*68+*4",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": true,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "48": {
+      "allele": "*48",
+      "missense": [
+        "A90V"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Normal function",
+      "cpic_activity": "1.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "18784265",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 3,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "East Asian": 0.0023
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "130": {
+      "allele": "*130",
+      "missense": [
+        "C191L"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "32759992"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "41x3": {
+      "allele": "*41x3",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.75",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "11037799",
+        "15289790",
+        "17001295",
+        "17112815",
+        "19364831"
+      ],
+      "cpic_n_citations": 5,
+      "function_assigned": true,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "134": {
+      "allele": "*134",
+      "missense": [
+        "R344Q"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "32759992"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "European": 1.06576e-05
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "34": {
+      "allele": "*34",
+      "missense": [
+        "R296C"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Normal function",
+      "cpic_activity": "1.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "East Asian": 0.0179,
+        "European": 0.054,
+        "Latino": 0.0005,
+        "Oceanian": 0.0018,
+        "Sub-Saharan African": 0.001
+      },
+      "n_ancestry_groups": 5,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "35": {
+      "allele": "*35",
+      "missense": [
+        "R296C",
+        "S486T",
+        "V11M"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Normal function",
+      "cpic_activity": "1.0",
+      "cpic_strength": "moderate",
+      "cpic_strength_raw": "Moderate",
+      "cpic_strength_ordinal": 3,
+      "cpic_citations": [
+        "9241659",
+        "12766015",
+        "21833166",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 5,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.011,
+        "American": 0.0532,
+        "Central/South Asian": 0.014,
+        "East Asian": 0.009,
+        "European": 0.1,
+        "Latino": 0.0722,
+        "Near Eastern": 0.026,
+        "Oceanian": 0.007,
+        "Sub-Saharan African": 0.00283401,
+        "Other": 0.0172649
+      },
+      "n_ancestry_groups": 10,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "102": {
+      "allele": "*102",
+      "missense": [
+        "A90V",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Near Eastern": 0.0033
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "59": {
+      "allele": "*59",
+      "missense": [
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "splice_defect"
+      ],
+      "n_missense": 2,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.5",
+      "cpic_strength": "moderate",
+      "cpic_strength_raw": "Moderate",
+      "cpic_strength_ordinal": 3,
+      "cpic_citations": [
+        "17001296",
+        "26335396"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "American": 0.001,
+        "European": 0.0065,
+        "African American/Afro-Caribbean": 0.000519211,
+        "Other": 0.00107296
+      },
+      "n_ancestry_groups": 4,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "146x2": {
+      "allele": "*146x2",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Sub-Saharan African": 0.00052
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "82": {
+      "allele": "*82",
+      "missense": [
+        "H94R",
+        "I109V",
+        "L91M",
+        "T107Y",
+        "V104A"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 5,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "American": 0.025,
+        "Central/South Asian": 0.005,
+        "Latino": 0.021
+      },
+      "n_ancestry_groups": 3,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "24": {
+      "allele": "*24",
+      "missense": [
+        "I297L"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "18838503",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 3,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "European": 1.06576e-05
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "4x2": {
+      "allele": "*4x2",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "moderate",
+      "cpic_strength_raw": "Moderate",
+      "cpic_strength_ordinal": 3,
+      "cpic_citations": [
+        "10022755",
+        "12152006"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.0411,
+        "American": 0.004,
+        "Central/South Asian": 0.003,
+        "European": 0.0162,
+        "Latino": 0.014,
+        "Near Eastern": 0.0087,
+        "Sub-Saharan African": 0.035
+      },
+      "n_ancestry_groups": 7,
+      "has_ancestry_freq": true,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "108": {
+      "allele": "*108",
+      "missense": [
+        "H352R",
+        "Y355C"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 2,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "European": 0.003,
+        "Other": 0.000292626
+      },
+      "n_ancestry_groups": 2,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "170": {
+      "allele": "*170",
+      "missense": [
+        "P430L"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Central/South Asian": 0.000144509,
+        "European": 5.32879e-06,
+        "Other": 9.75419e-05
+      },
+      "n_ancestry_groups": 3,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "22": {
+      "allele": "*22",
+      "missense": [
+        "R28C"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "European": 0.003,
+        "Central/South Asian": 0.00187861,
+        "Other": 0.000877877
+      },
+      "n_ancestry_groups": 3,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "49": {
+      "allele": "*49",
+      "missense": [
+        "F120I",
+        "P34S",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.5",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "19158312",
+        "18784265",
+        "19364831",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 5,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "East Asian": 0.019,
+        "European": 1.06576e-05,
+        "Other": 0.000195084
+      },
+      "n_ancestry_groups": 3,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "153": {
+      "allele": "*153",
+      "missense": [
+        "E215K"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Sub-Saharan African": 0.00052
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "104": {
+      "allele": "*104",
+      "missense": [
+        "E156V",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Near Eastern": 0.0033
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "175": {
+      "allele": "*175",
+      "missense": [
+        "R296C",
+        "S486T",
+        "V11M",
+        "V338M"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 4,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "58": {
+      "allele": "*58",
+      "missense": [
+        "R296C",
+        "S486T",
+        "T107I"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "174_175insFRP"
+      ],
+      "n_missense": 3,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.006
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "1x2": {
+      "allele": "*1x2",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Increased function",
+      "cpic_activity": "2.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "7616439",
+        "9012401"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.0484,
+        "American": 0.045,
+        "Central/South Asian": 0.006,
+        "East Asian": 0.0071,
+        "European": 0.0357,
+        "Latino": 0.029,
+        "Near Eastern": 0.0549,
+        "Oceanian": 0.13,
+        "Sub-Saharan African": 0.024
+      },
+      "n_ancestry_groups": 9,
+      "has_ancestry_freq": true,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "73": {
+      "allele": "*73",
+      "missense": [
+        "R296C",
+        "S486T",
+        "V104M"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Sub-Saharan African": 0.0048,
+        "Other": 9.75419e-05
+      },
+      "n_ancestry_groups": 2,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "177": {
+      "allele": "*177",
+      "missense": [
+        "P34S",
+        "R329L",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "114": {
+      "allele": "*114",
+      "missense": [
+        "G169R",
+        "P34S",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 4,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "10064570",
+        "18784265",
+        "24647041"
+      ],
+      "cpic_n_citations": 3,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "East Asian": 0.0009
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "61": {
+      "allele": "*61",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "74": {
+      "allele": "*74",
+      "missense": [
+        "L91M"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Sub-Saharan African": 0.0048
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "86": {
+      "allele": "*86",
+      "missense": [
+        "E278K",
+        "M279K"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 2,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Central/South Asian": 0.023,
+        "East Asian": 0.0037
+      },
+      "n_ancestry_groups": 2,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "149": {
+      "allele": "*149",
+      "missense": [
+        "D97E",
+        "R296C",
+        "S486T",
+        "V136I",
+        "V338M"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 5,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "East Asian": 0.001,
+        "Sub-Saharan African": 0.0026,
+        "African American/Afro-Caribbean": 0.00129803,
+        "Other": 9.75419e-05
+      },
+      "n_ancestry_groups": 4,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "157": {
+      "allele": "*157",
+      "missense": [
+        "A165V",
+        "R296C",
+        "S486T",
+        "V136I",
+        "V338M"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 5,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Sub-Saharan African": 0.00052
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "45x2": {
+      "allele": "*45x2",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Increased function",
+      "cpic_activity": "2.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "15768052",
+        "24647041"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.0018,
+        "Sub-Saharan African": 0.001
+      },
+      "n_ancestry_groups": 2,
+      "has_ancestry_freq": true,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "126": {
+      "allele": "*126",
+      "missense": [
+        "R296C",
+        "S135F",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.000259605,
+        "Central/South Asian": 0.000144509
+      },
+      "n_ancestry_groups": 2,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "3x2": {
+      "allele": "*3x2",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "2211621"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "European": 0.0001,
+        "Latino": 0.0005
+      },
+      "n_ancestry_groups": 2,
+      "has_ancestry_freq": true,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "29": {
+      "allele": "*29",
+      "missense": [
+        "R296C",
+        "S486T",
+        "V136I",
+        "V338M"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 4,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.5",
+      "cpic_strength": "moderate",
+      "cpic_strength_raw": "Moderate",
+      "cpic_strength_ordinal": 3,
+      "cpic_citations": [
+        "11470994",
+        "11823760",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 4,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.112,
+        "American": 0.012,
+        "Central/South Asian": 0.009,
+        "East Asian": 0.0007,
+        "European": 0.02,
+        "Latino": 0.034,
+        "Near Eastern": 0.016,
+        "Sub-Saharan African": 0.198,
+        "Other": 0.0108272
+      },
+      "n_ancestry_groups": 9,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "123": {
+      "allele": "*123",
+      "missense": [
+        "L302P",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "splice_defect"
+      ],
+      "n_missense": 3,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "31368850"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "131": {
+      "allele": "*131",
+      "missense": [
+        "L231P"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "32759992"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "European": 2.66439e-06
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "184": {
+      "allele": "*184",
+      "missense": [
+        "R296C",
+        "V11M"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 2,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "120": {
+      "allele": "*120",
+      "missense": [],
+      "nonsense": [
+        "L22X"
+      ],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": true,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "64": {
+      "allele": "*64",
+      "missense": [
+        "P34S",
+        "S486T",
+        "T107I"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.000259605,
+        "Sub-Saharan African": 0.000404858,
+        "Other": 9.75419e-05
+      },
+      "n_ancestry_groups": 3,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "50": {
+      "allele": "*50",
+      "missense": [
+        "E156A"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.5",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "18784265",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 3,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "East Asian": 0.0023
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "138": {
+      "allele": "*138",
+      "missense": [
+        "R296C",
+        "R474Q",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "splice_defect"
+      ],
+      "n_missense": 3,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "31536170"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "European": 1.86508e-05
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "1x\u22653": {
+      "allele": "*1x\u22653",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Increased function",
+      "cpic_activity": "\u22653.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "7616439",
+        "9012401"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "American": 0.001,
+        "European": 0.003,
+        "Latino": 0.0005,
+        "Sub-Saharan African": 0.002
+      },
+      "n_ancestry_groups": 4,
+      "has_ancestry_freq": true,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "156": {
+      "allele": "*156",
+      "missense": [
+        "R296C",
+        "S486T",
+        "V136I",
+        "V338M"
+      ],
+      "nonsense": [
+        "Q52X"
+      ],
+      "other_impact": [],
+      "n_missense": 4,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "Sub-Saharan African": 0.00104
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "17x2": {
+      "allele": "*17x2",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Normal function",
+      "cpic_activity": "1.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "8764380",
+        "8971426",
+        "11823760"
+      ],
+      "cpic_n_citations": 3,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.01,
+        "Latino": 0.05,
+        "Sub-Saharan African": 0.002
+      },
+      "n_ancestry_groups": 3,
+      "has_ancestry_freq": true,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "4": {
+      "allele": "*4",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [
+        "splice_defect"
+      ],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "strong",
+      "cpic_strength_raw": "Strong",
+      "cpic_strength_ordinal": 4,
+      "cpic_citations": [
+        "2211621",
+        "11266079",
+        "1978251",
+        "1978565"
+      ],
+      "cpic_n_citations": 4,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.11,
+        "American": 0.425,
+        "Central/South Asian": 0.1844,
+        "East Asian": 0.0435,
+        "European": 0.334,
+        "Latino": 0.2063,
+        "Near Eastern": 0.226,
+        "Oceanian": 0.111,
+        "Sub-Saharan African": 0.0909,
+        "Other": 0.062817
+      },
+      "n_ancestry_groups": 10,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "143": {
+      "allele": "*143",
+      "missense": [
+        "V11M"
+      ],
+      "nonsense": [
+        "Y124X"
+      ],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "33998274"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": true,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "127": {
+      "allele": "*127",
+      "missense": [
+        "R365H",
+        "Y355C"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 2,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "European": 7.99318e-06
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "46": {
+      "allele": "*46",
+      "missense": [
+        "E155K",
+        "R26H",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 4,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Normal function",
+      "cpic_activity": "1.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "15768052",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 3,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.0112,
+        "American": 0.001,
+        "Near Eastern": 0.003,
+        "Sub-Saharan African": 0.00526316,
+        "European": 2.66439e-06,
+        "Other": 0.000780336
+      },
+      "n_ancestry_groups": 6,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "36": {
+      "allele": "*36",
+      "missense": [
+        "P34S",
+        "P469A",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "_A482S",
+        "_F481V",
+        "_G479R",
+        "_H478S",
+        "_T470A"
+      ],
+      "n_missense": 3,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "moderate",
+      "cpic_strength_raw": "Moderate",
+      "cpic_strength_ordinal": 3,
+      "cpic_citations": [
+        "7935325",
+        "18784265",
+        "9918137",
+        "16425111",
+        "24647041",
+        "30366777",
+        "16415111"
+      ],
+      "cpic_n_citations": 7,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.0098,
+        "East Asian": 0.164,
+        "European": 0.0002,
+        "Latino": 0.002,
+        "Sub-Saharan African": 0.004
+      },
+      "n_ancestry_groups": 5,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "39": {
+      "allele": "*39",
+      "missense": [
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Normal function",
+      "cpic_activity": "1.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "18784265",
+        "11266079",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 4,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.028,
+        "American": 0.001,
+        "Central/South Asian": 0.004,
+        "East Asian": 0.0118,
+        "European": 0.146,
+        "Latino": 0.008,
+        "Near Eastern": 0.04,
+        "Oceanian": 0.0072,
+        "Sub-Saharan African": 0.00202429
+      },
+      "n_ancestry_groups": 9,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "56": {
+      "allele": "*56",
+      "missense": [
+        "S486T"
+      ],
+      "nonsense": [
+        "R344X"
+      ],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "16679388",
+        "17392730"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.0024,
+        "European": 0.0196,
+        "Sub-Saharan African": 0.002,
+        "Other": 0.000195084
+      },
+      "n_ancestry_groups": 4,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "166": {
+      "allele": "*166",
+      "missense": [
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "L231del"
+      ],
+      "n_missense": 2,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "81": {
+      "allele": "*81",
+      "missense": [
+        "E278K",
+        "M279K"
+      ],
+      "nonsense": [
+        "R269X"
+      ],
+      "other_impact": [],
+      "n_missense": 2,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "23799451"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": true,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "103": {
+      "allele": "*103",
+      "missense": [
+        "A90V",
+        "N166D",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 4,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Near Eastern": 0.0033
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "18": {
+      "allele": "*18",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [
+        "468_470dupVPT"
+      ],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "moderate",
+      "cpic_strength_raw": "Moderate",
+      "cpic_strength_ordinal": 3,
+      "cpic_citations": [
+        "8946471",
+        "10471060",
+        "18784265",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 5,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "East Asian": 0.0053
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "37": {
+      "allele": "*37",
+      "missense": [
+        "P34S",
+        "R201H",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "159": {
+      "allele": "*159",
+      "missense": [
+        "P41L",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Sub-Saharan African": 0.000809717,
+        "Other": 9.75419e-05
+      },
+      "n_ancestry_groups": 2,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "109": {
+      "allele": "*109",
+      "missense": [
+        "V338M"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "K281del"
+      ],
+      "n_missense": 1,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.25",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "11470994",
+        "1844820",
+        "8101460",
+        "11266079",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 6,
+      "function_assigned": true,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "142": {
+      "allele": "*142",
+      "missense": [
+        "P34S",
+        "R28C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "33998274"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Central/South Asian": 0.000433526,
+        "European": 0.00104178,
+        "Other": 0.000682794
+      },
+      "n_ancestry_groups": 3,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "2x2": {
+      "allele": "*2x2",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Increased function",
+      "cpic_activity": "2.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "7616439",
+        "7903454",
+        "8764380"
+      ],
+      "cpic_n_citations": 3,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.0437,
+        "American": 0.016,
+        "Central/South Asian": 0.016,
+        "East Asian": 0.0099,
+        "European": 0.0435,
+        "Latino": 0.0329,
+        "Near Eastern": 0.058,
+        "Sub-Saharan African": 0.0288
+      },
+      "n_ancestry_groups": 8,
+      "has_ancestry_freq": true,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "117": {
+      "allele": "*117",
+      "missense": [
+        "D337N",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "European": 0.004,
+        "Central/South Asian": 0.000578035,
+        "Other": 0.000195084
+      },
+      "n_ancestry_groups": 3,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "98": {
+      "allele": "*98",
+      "missense": [
+        "H463D",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "25469868",
+        "26310775",
+        "26666748",
+        "26544071",
+        "26406933",
+        "27109434",
+        "27097346",
+        "27016952",
+        "26542054",
+        "26937172",
+        "26968424",
+        "27203132",
+        "27251229",
+        "27354764",
+        "27538917"
+      ],
+      "cpic_n_citations": 15,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "161": {
+      "allele": "*161",
+      "missense": [
+        "R296C",
+        "S486T",
+        "V119L"
+      ],
+      "nonsense": [
+        "E273X"
+      ],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "Sub-Saharan African": 0.00208,
+        "Other": 9.75419e-05
+      },
+      "n_ancestry_groups": 2,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "42": {
+      "allele": "*42",
+      "missense": [
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "Q364fs"
+      ],
+      "n_missense": 2,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "12811367"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.0055,
+        "Central/South Asian": 0.003,
+        "Sub-Saharan African": 0.001
+      },
+      "n_ancestry_groups": 3,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "23": {
+      "allele": "*23",
+      "missense": [
+        "A85V"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "European": 7.99318e-06,
+        "Other": 9.75419e-05
+      },
+      "n_ancestry_groups": 2,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "40": {
+      "allele": "*40",
+      "missense": [
+        "R296C",
+        "S486T",
+        "T107I"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "174_175insFRPx2"
+      ],
+      "n_missense": 3,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "moderate",
+      "cpic_strength_raw": "Moderate",
+      "cpic_strength_ordinal": 3,
+      "cpic_citations": [
+        "12152006",
+        "12811367",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 4,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.016,
+        "European": 0.0054,
+        "Sub-Saharan African": 0.024,
+        "Other": 0.000195084
+      },
+      "n_ancestry_groups": 4,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "72": {
+      "allele": "*72",
+      "missense": [
+        "E383K",
+        "P34S",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "19158312",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 3,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "European": 1.86508e-05
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "87": {
+      "allele": "*87",
+      "missense": [
+        "A5V",
+        "P34S",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "25469868",
+        "26310775",
+        "26666748",
+        "26544071",
+        "26406933",
+        "27109434",
+        "27097346",
+        "27016952",
+        "26542054",
+        "26937172",
+        "26968424",
+        "27203132",
+        "27251229",
+        "27354764",
+        "27538917"
+      ],
+      "cpic_n_citations": 15,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "21": {
+      "allele": "*21",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [
+        "R269fs"
+      ],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "10471060",
+        "15618746"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "East Asian": 0.017,
+        "European": 1.06576e-05,
+        "Other": 0.000195084
+      },
+      "n_ancestry_groups": 3,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "13+*1": {
+      "allele": "*13+*1",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Normal function",
+      "cpic_activity": "1.0",
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": true,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "11": {
+      "allele": "*11",
+      "missense": [
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "splice_defect"
+      ],
+      "n_missense": 2,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "8563771",
+        "9241659"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.003,
+        "European": 0.001
+      },
+      "n_ancestry_groups": 2,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "181": {
+      "allele": "*181",
+      "missense": [
+        "V229I"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "99": {
+      "allele": "*99",
+      "missense": [
+        "P34S",
+        "R88P",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "29327975"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "Central/South Asian": 0.002
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "111": {
+      "allele": "*111",
+      "missense": [
+        "G111S",
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "31368850"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "Central/South Asian": 0.008,
+        "European": 0.004,
+        "Other": 0.000390168
+      },
+      "n_ancestry_groups": 3,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "33": {
+      "allele": "*33",
+      "missense": [
+        "A237S"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Normal function",
+      "cpic_activity": "1.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "9241659",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 3,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "American": 0.0053,
+        "Central/South Asian": 0.00447977,
+        "East Asian": 0.0003,
+        "European": 0.019,
+        "African American/Afro-Caribbean": 0.00181724,
+        "Other": 0.00282872
+      },
+      "n_ancestry_groups": 6,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "5": {
+      "allele": "*5",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "definitive",
+      "cpic_strength_raw": "Definitve",
+      "cpic_strength_ordinal": 5,
+      "cpic_citations": [
+        "1673290",
+        "11266079",
+        "31544239"
+      ],
+      "cpic_n_citations": 3,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.087,
+        "American": 0.0485,
+        "Central/South Asian": 0.158,
+        "East Asian": 0.096,
+        "European": 0.091,
+        "Latino": 0.048,
+        "Near Eastern": 0.037,
+        "Oceanian": 0.222,
+        "Sub-Saharan African": 0.1635
+      },
+      "n_ancestry_groups": 9,
+      "has_ancestry_freq": true,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "75": {
+      "allele": "*75",
+      "missense": [
+        "R441H"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "24647041",
+        "26652007",
+        "30366777"
+      ],
+      "cpic_n_citations": 3,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "East Asian": 0.000784929,
+        "Central/South Asian": 0.000144509,
+        "European": 5.32879e-06
+      },
+      "n_ancestry_groups": 3,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "121": {
+      "allele": "*121",
+      "missense": [
+        "H167Q",
+        "N166D",
+        "R296C",
+        "S168A",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 5,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Unknown function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "no evidence",
+      "cpic_strength_raw": "No Evidence",
+      "cpic_strength_ordinal": 0,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.003
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "186": {
+      "allele": "*186",
+      "missense": [
+        "G145C"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "9x2": {
+      "allele": "*9x2",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.5",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "1844820",
+        "8101460",
+        "11266079",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 5,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "European": 0.001
+      },
+      "n_ancestry_groups": 1,
+      "has_ancestry_freq": true,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "68": {
+      "allele": "*68",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "No function",
+      "cpic_activity": "0.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "22111604"
+      ],
+      "cpic_n_citations": 1,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "American": 0.001,
+        "Central/South Asian": 0.001
+      },
+      "n_ancestry_groups": 2,
+      "has_ancestry_freq": true,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "1": {
+      "allele": "*1",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Normal function",
+      "cpic_activity": "1.0",
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 1.0,
+        "American": 0.994,
+        "East Asian": 0.9931,
+        "European": 1.0,
+        "Latino": 0.998,
+        "Near Eastern": 0.9,
+        "Oceanian": 0.8669,
+        "Sub-Saharan African": 0.96,
+        "Central/South Asian": 0.96,
+        "Other": 0.214202
+      },
+      "n_ancestry_groups": 10,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "70": {
+      "allele": "*70",
+      "missense": [
+        "S486T",
+        "V119M",
+        "V136I",
+        "V338M"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 4,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "30": {
+      "allele": "*30",
+      "missense": [
+        "R296C",
+        "S486T"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "174_175insFRP"
+      ],
+      "n_missense": 2,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 2,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "17": {
+      "allele": "*17",
+      "missense": [
+        "R296C",
+        "S486T",
+        "T107I"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 3,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.5",
+      "cpic_strength": "moderate",
+      "cpic_strength_raw": "Moderate",
+      "cpic_strength_ordinal": 3,
+      "cpic_citations": [
+        "8764380",
+        "8971426",
+        "9415713",
+        "11823760",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 6,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.213,
+        "American": 0.023,
+        "Central/South Asian": 0.01,
+        "East Asian": 0.005,
+        "European": 0.07,
+        "Latino": 0.102,
+        "Near Eastern": 0.092,
+        "Oceanian": 0.002,
+        "Sub-Saharan African": 0.34,
+        "Other": 0.0195084
+      },
+      "n_ancestry_groups": 10,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "141": {
+      "allele": "*141",
+      "missense": [
+        "E410K",
+        "P469A",
+        "R296C",
+        "S486T",
+        "T107I"
+      ],
+      "nonsense": [],
+      "other_impact": [
+        "_A482S",
+        "_F481V",
+        "_G479R",
+        "_H478S",
+        "_T470A"
+      ],
+      "n_missense": 5,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Uncertain function",
+      "cpic_activity": "n/a",
+      "cpic_strength": "inadequate",
+      "cpic_strength_raw": "Inadequate",
+      "cpic_strength_ordinal": 1,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "9": {
+      "allele": "*9",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [
+        "K281del"
+      ],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.25",
+      "cpic_strength": "moderate",
+      "cpic_strength_raw": "Moderate",
+      "cpic_strength_ordinal": 3,
+      "cpic_citations": [
+        "1844820",
+        "8101460",
+        "11266079",
+        "24647041",
+        "30366777",
+        "32599653",
+        "33932135",
+        "33792048",
+        "33967790",
+        "30312494"
+      ],
+      "cpic_n_citations": 10,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "African American/Afro-Caribbean": 0.013,
+        "American": 0.016,
+        "Central/South Asian": 0.01,
+        "East Asian": 0.033,
+        "European": 0.0643,
+        "Latino": 0.044,
+        "Near Eastern": 0.008,
+        "Sub-Saharan African": 0.000809717,
+        "Other": 0.00770581
+      },
+      "n_ancestry_groups": 9,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "36+*10": {
+      "allele": "*36+*10",
+      "missense": [],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 0,
+      "is_missense_only": false,
+      "is_single_missense": false,
+      "cpic_status": "Decreased function",
+      "cpic_activity": "0.25",
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": true,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": false,
+      "in_cpic": true
+    },
+    "53": {
+      "allele": "*53",
+      "missense": [
+        "A122S",
+        "F120I"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 2,
+      "is_missense_only": true,
+      "is_single_missense": false,
+      "cpic_status": "Normal function",
+      "cpic_activity": "1.0",
+      "cpic_strength": "limited",
+      "cpic_strength_raw": "Limited",
+      "cpic_strength_ordinal": 2,
+      "cpic_citations": [
+        "18784265",
+        "24647041",
+        "30366777"
+      ],
+      "cpic_n_citations": 3,
+      "function_assigned": true,
+      "ancestry_freq": {
+        "East Asian": 0.0017,
+        "Latino": 0.005,
+        "European": 1.59864e-05
+      },
+      "n_ancestry_groups": 3,
+      "has_ancestry_freq": true,
+      "in_pharmvar": true,
+      "in_cpic": true
+    },
+    "178": {
+      "allele": "*178",
+      "missense": [
+        "G192R"
+      ],
+      "nonsense": [],
+      "other_impact": [],
+      "n_missense": 1,
+      "is_missense_only": true,
+      "is_single_missense": true,
+      "cpic_status": null,
+      "cpic_activity": null,
+      "cpic_strength": null,
+      "cpic_strength_raw": null,
+      "cpic_strength_ordinal": null,
+      "cpic_citations": [],
+      "cpic_n_citations": 0,
+      "function_assigned": false,
+      "ancestry_freq": {},
+      "n_ancestry_groups": 0,
+      "has_ancestry_freq": false,
+      "in_pharmvar": true,
+      "in_cpic": true
+    }
+  }
+}

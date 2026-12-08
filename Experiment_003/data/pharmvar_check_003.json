@@ -1,0 +1,159 @@
+{
+  "archive_path": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\s\\469312495298\\scratchpad\\pharmvar_dl\\cyp2d6_current.zip",
+  "archive_sha256": "806d20245ec19a99048ee0023bed90a7521ef5c611f5b404c7fa36284ace0484",
+  "archive_size_bytes": 13598851,
+  "release_version": "6.2.29",
+  "top_level_folder": "CYP2D6-6.2.29",
+  "archive_file_date_earliest": "2026-09-22",
+  "archive_file_date_latest": "2026-09-22",
+  "n_vcf_files": 566,
+  "alleles": {
+    "1": {
+      "n_suballele_vcfs": 68,
+      "definition_source": "68 suballele VCFs",
+      "missense_current_release": [],
+      "missense_exp002": [],
+      "match": true,
+      "added": [],
+      "removed": [],
+      "all_suballeles_same_missense": true,
+      "n_distinct_missense_sets": 1
+    },
+    "2": {
+      "n_suballele_vcfs": 40,
+      "definition_source": "CYP2D6_2.vcf",
+      "missense_current_release": [
+        "R296C",
+        "S486T"
+      ],
+      "missense_exp002": [
+        "R296C",
+        "S486T"
+      ],
+      "match": true,
+      "added": [],
+      "removed": [],
+      "all_suballeles_same_missense": true,
+      "n_distinct_missense_sets": 1
+    },
+    "10": {
+      "n_suballele_vcfs": 10,
+      "definition_source": "CYP2D6_10.vcf",
+      "missense_current_release": [
+        "P34S",
+        "S486T"
+      ],
+      "missense_exp002": [
+        "P34S",
+        "S486T"
+      ],
+      "match": true,
+      "added": [],
+      "removed": [],
+      "all_suballeles_same_missense": true,
+      "n_distinct_missense_sets": 1
+    },
+    "17": {
+      "n_suballele_vcfs": 10,
+      "definition_source": "CYP2D6_17.vcf",
+      "missense_current_release": [
+        "R296C",
+        "S486T",
+        "T107I"
+      ],
+      "missense_exp002": [
+        "R296C",
+        "S486T",
+        "T107I"
+      ],
+      "match": true,
+      "added": [],
+      "removed": [],
+      "all_suballeles_same_missense": true,
+      "n_distinct_missense_sets": 1
+    },
+    "29": {
+      "n_suballele_vcfs": 2,
+      "definition_source": "CYP2D6_29.vcf",
+      "missense_current_release": [
+        "R296C",
+        "S486T",
+        "V136I",
+        "V338M"
+      ],
+      "missense_exp002": [
+        "R296C",
+        "S486T",
+        "V136I",
+        "V338M"
+      ],
+      "match": true,
+      "added": [],
+      "removed": [],
+      "all_suballeles_same_missense": true,
+      "n_distinct_missense_sets": 1
+    }
+  },
+  "folded_cross_check": {
+    "*1": {
+      "folded_substitutions": [],
+      "current_release": [],
+      "match": true
+    },
+    "*2": {
+      "folded_substitutions": [
+        "R296C",
+        "S486T"
+      ],
+      "current_release": [
+        "R296C",
+        "S486T"
+      ],
+      "match": true
+    },
+    "*17": {
+      "folded_substitutions": [
+        "R296C",
+        "S486T",
+        "T107I"
+      ],
+      "current_release": [
+        "R296C",
+        "S486T",
+        "T107I"
+      ],
+      "match": true
+    },
+    "*29": {
+      "folded_substitutions": [
+        "R296C",
+        "S486T",
+        "V136I",
+        "V338M"
+      ],
+      "current_release": [
+        "R296C",
+        "S486T",
+        "V136I",
+        "V338M"
+      ],
+      "match": true
+    },
+    "*10": {
+      "folded_substitutions": [
+        "P34S",
+        "S486T"
+      ],
+      "current_release": [
+        "P34S",
+        "S486T"
+      ],
+      "match": true
+    }
+  },
+  "folded_cross_check_all_match": true,
+  "star29_trap": {
+    "archive_says_V136I": true,
+    "archive_says_V136M": false
+  }
+}

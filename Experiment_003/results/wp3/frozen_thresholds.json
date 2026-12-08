@@ -1,0 +1,28 @@
+{
+  "computed_utc": "2026-12-07T11:13:37+00:00",
+  "computed_date": "2026-12-07",
+  "source": "kaggle_arm1_strain.ipynb (Parts 1/2/5, no GPU)",
+  "frozen": true,
+  "note": "Frozen BEFORE any MSA-perturbation analysis. Do not modify. The GPU notebook adds the 25-model dropout null under 'dropout_null' and must not touch anything else here.",
+  "open_to_closed_rmsd_2f9q_vs_3qm4": 2.404017099476192,
+  "open_to_closed_n_common_ca": 454,
+  "gate2_threshold_5pct": 0.1202008549738096,
+  "gate2_criterion_description": "The largest measured allele effect must be >= 5% of the open-to-closed conformational shift (2F9Q vs 3QM4) for Gate 2 to pass.",
+  "star1_model_to_model_null": {
+    "n_models": 5,
+    "n_pairs": 10,
+    "mean_rmsd": 0.6997600566393503,
+    "sd_rmsd": 0.3411750692650145,
+    "max_rmsd": 1.168820322981425,
+    "p95_rmsd": 1.1567934958770572,
+    "note": "From the five ranked models already on disk. This is NOT the pre-registered 25-model dropout null, which needs the GPU notebook; it is reported as what it is."
+  },
+  "star1_self_strain": {
+    "mean": 0.027793934924684578,
+    "sd": 0.051209320217310075,
+    "p95": 0.06948362905487751,
+    "n_comparisons": 4
+  },
+  "exp002_inter_model_rmsd_angstrom": 1.117,
+  "dropout_null": null
+}

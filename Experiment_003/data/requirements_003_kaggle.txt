@@ -1,0 +1,30 @@
+# Experiment 003 -- the packages the Kaggle notebooks install, which the local
+# Windows environment cannot provide. requirements_003.txt covers the local
+# environment; this file covers the two Arm 1 notebooks and the ESM-2 notebook.
+#
+# These are NOT installed locally. Two of them cannot be:
+#   - mkdssp has no Windows build (it is a system binary, not a Python package)
+#   - the PDAnalysis install was blocked on this machine and was not worked around
+#
+# notebooks/kaggle_arm1_strain.ipynb  (accelerator: NONE, ~15 min)
+PDAnalysis==0.0.4
+biopython==1.83
+# plus: apt-get install dssp   (binary is 'mkdssp' or 'dssp' depending on image)
+# statsmodels, scipy, numpy, pandas come from the Kaggle image and their
+# versions are PRINTED in the notebook output rather than pinned, because
+# Kaggle pins its own.
+
+# notebooks/kaggle_arm1_null_msa.ipynb  (accelerator: GPU, ~8 h staged)
+colabfold[alphafold]==1.6.3
+# jax[cuda12]   -- not pinned; ColabFold 1.6.3's own README does not pin it
+# ColabFold 1.6.3 is the version Experiment 002 used (recorded in each result
+# zip's log.txt as "colabfold 1.6.3 (eb061aa6)"). The notebook verifies the
+# installed version and prints a loud warning if it differs, because a version
+# change is a change of instrument.
+# mmseqs2 is deliberately NOT installed: no alignment is searched. The notebook
+# reuses each allele's own Experiment 002 .a3m and subsamples it with --max-msa.
+
+# notebooks/kaggle_esm2_scoring.ipynb  (accelerator: none needed)
+fair-esm
+torch
+# model: esm2_t33_650M_UR50D, wild-type-marginal LLR

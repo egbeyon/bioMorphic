@@ -1,0 +1,384 @@
+[
+  {
+    "pdb_id": "2F9Q",
+    "path": "C:\\Users\\user\\Documents\\BioMorph\\03\\data\\structures\\2F9Q.pdb",
+    "sha256": "c621ce279d102d6cb01f79019daaa58da890db3f6408a48d3d65644903cd6d7e",
+    "size_bytes": 1281744,
+    "resolution": 3.0,
+    "name": "crystal structure of human cytochrome p450 2d6",
+    "chain_ids": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "chain_used": "A",
+    "first_residue": 34,
+    "last_residue": 497,
+    "n_residues_resolved": 454,
+    "n_gaps": 10,
+    "numbering_checked": 454,
+    "numbering_agree": 451,
+    "numbering_agreement_pct": 99.34,
+    "numbering_disagreements_first20": [
+      {
+        "res_num": 230,
+        "pdb": "D",
+        "p10635": "L"
+      },
+      {
+        "res_num": 231,
+        "pdb": "R",
+        "p10635": "L"
+      },
+      {
+        "res_num": 374,
+        "pdb": "M",
+        "p10635": "V"
+      }
+    ],
+    "offset_vs_p10635": 0,
+    "key_residues": {
+      "443": {
+        "role": "Heme axial ligand; FxxGxxxCxG motif",
+        "expected": "CYS",
+        "found": "CYS",
+        "present": true,
+        "matches": true
+      },
+      "301": {
+        "role": "Proton relay; essential for catalysis",
+        "expected": "ASP",
+        "found": "ASP",
+        "present": true,
+        "matches": true
+      },
+      "216": {
+        "role": "Active site",
+        "expected": "GLU",
+        "found": "GLU",
+        "present": true,
+        "matches": true
+      },
+      "120": {
+        "role": "Substrate binding",
+        "expected": "PHE",
+        "found": "PHE",
+        "present": true,
+        "matches": true
+      },
+      "483": {
+        "role": "Substrate binding",
+        "expected": "PHE",
+        "found": "PHE",
+        "present": true,
+        "matches": true
+      },
+      "107": {
+        "role": "*17 substitution T107I",
+        "expected": "THR",
+        "found": "THR",
+        "present": true,
+        "matches": true
+      },
+      "136": {
+        "role": "*29 substitution V136I",
+        "expected": "VAL",
+        "found": "VAL",
+        "present": true,
+        "matches": true
+      },
+      "296": {
+        "role": "*2/*17/*29/*10 shared R296C",
+        "expected": "ARG",
+        "found": "ARG",
+        "present": true,
+        "matches": true
+      },
+      "338": {
+        "role": "*29 substitution V338M",
+        "expected": "VAL",
+        "found": "VAL",
+        "present": true,
+        "matches": true
+      },
+      "34": {
+        "role": "*10 substitution P34S",
+        "expected": "PRO",
+        "found": "PRO",
+        "present": true,
+        "matches": true
+      },
+      "486": {
+        "role": "Shared by all variants S486T",
+        "expected": "SER",
+        "found": "SER",
+        "present": true,
+        "matches": true
+      }
+    },
+    "heteroatoms": {
+      "HEM": 4,
+      "SO4": 2
+    },
+    "waters": 11,
+    "heme_fe_coord": [
+      -12.796,
+      50.784,
+      -6.164
+    ],
+    "fe_to_c443_sg_angstrom": 2.431
+  },
+  {
+    "pdb_id": "3QM4",
+    "path": "C:\\Users\\user\\Documents\\BioMorph\\03\\data\\structures\\3QM4.pdb",
+    "sha256": "a54fb446ff5f6de50bf780531f9a038a11f18db59dc65f02ffc3a4dc96af6e56",
+    "size_bytes": 668250,
+    "resolution": 2.85,
+    "name": "human cytochrome p450 (cyp) 2d6 - prinomastat complex",
+    "chain_ids": [
+      "A",
+      "B"
+    ],
+    "chain_used": "A",
+    "first_residue": 33,
+    "last_residue": 497,
+    "n_residues_resolved": 465,
+    "n_gaps": 0,
+    "numbering_checked": 465,
+    "numbering_agree": 464,
+    "numbering_agreement_pct": 99.78,
+    "numbering_disagreements_first20": [
+      {
+        "res_num": 33,
+        "pdb": "L",
+        "p10635": "Y"
+      }
+    ],
+    "offset_vs_p10635": 0,
+    "key_residues": {
+      "443": {
+        "role": "Heme axial ligand; FxxGxxxCxG motif",
+        "expected": "CYS",
+        "found": "CYS",
+        "present": true,
+        "matches": true
+      },
+      "301": {
+        "role": "Proton relay; essential for catalysis",
+        "expected": "ASP",
+        "found": "ASP",
+        "present": true,
+        "matches": true
+      },
+      "216": {
+        "role": "Active site",
+        "expected": "GLU",
+        "found": "GLU",
+        "present": true,
+        "matches": true
+      },
+      "120": {
+        "role": "Substrate binding",
+        "expected": "PHE",
+        "found": "PHE",
+        "present": true,
+        "matches": true
+      },
+      "483": {
+        "role": "Substrate binding",
+        "expected": "PHE",
+        "found": "PHE",
+        "present": true,
+        "matches": true
+      },
+      "107": {
+        "role": "*17 substitution T107I",
+        "expected": "THR",
+        "found": "THR",
+        "present": true,
+        "matches": true
+      },
+      "136": {
+        "role": "*29 substitution V136I",
+        "expected": "VAL",
+        "found": "VAL",
+        "present": true,
+        "matches": true
+      },
+      "296": {
+        "role": "*2/*17/*29/*10 shared R296C",
+        "expected": "ARG",
+        "found": "ARG",
+        "present": true,
+        "matches": true
+      },
+      "338": {
+        "role": "*29 substitution V338M",
+        "expected": "VAL",
+        "found": "VAL",
+        "present": true,
+        "matches": true
+      },
+      "34": {
+        "role": "*10 substitution P34S",
+        "expected": "PRO",
+        "found": "PRO",
+        "present": true,
+        "matches": true
+      },
+      "486": {
+        "role": "Shared by all variants S486T",
+        "expected": "SER",
+        "found": "SER",
+        "present": true,
+        "matches": true
+      }
+    },
+    "heteroatoms": {
+      "HEM": 2,
+      "NI": 1,
+      "PN0": 2
+    },
+    "waters": 7,
+    "heme_fe_coord": [
+      -12.824,
+      -16.785,
+      37.045
+    ],
+    "fe_to_c443_sg_angstrom": 2.34
+  },
+  {
+    "pdb_id": "3TBG",
+    "path": "C:\\Users\\user\\Documents\\BioMorph\\03\\data\\structures\\3TBG.pdb",
+    "sha256": "378ba25f138b2416bd1fc1ef0897474027b7ba93365a943d912301ba3f4992b8",
+    "size_bytes": 1384695,
+    "resolution": 2.1,
+    "name": "human cytochrome p450 2d6 with two thioridazines bound in active site",
+    "chain_ids": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "chain_used": "A",
+    "first_residue": 31,
+    "last_residue": 497,
+    "n_residues_resolved": 467,
+    "n_gaps": 0,
+    "numbering_checked": 467,
+    "numbering_agree": 464,
+    "numbering_agreement_pct": 99.36,
+    "numbering_disagreements_first20": [
+      {
+        "res_num": 31,
+        "pdb": "G",
+        "p10635": "A"
+      },
+      {
+        "res_num": 32,
+        "pdb": "K",
+        "p10635": "R"
+      },
+      {
+        "res_num": 33,
+        "pdb": "L",
+        "p10635": "Y"
+      }
+    ],
+    "offset_vs_p10635": 0,
+    "key_residues": {
+      "443": {
+        "role": "Heme axial ligand; FxxGxxxCxG motif",
+        "expected": "CYS",
+        "found": "CYS",
+        "present": true,
+        "matches": true
+      },
+      "301": {
+        "role": "Proton relay; essential for catalysis",
+        "expected": "ASP",
+        "found": "ASP",
+        "present": true,
+        "matches": true
+      },
+      "216": {
+        "role": "Active site",
+        "expected": "GLU",
+        "found": "GLU",
+        "present": true,
+        "matches": true
+      },
+      "120": {
+        "role": "Substrate binding",
+        "expected": "PHE",
+        "found": "PHE",
+        "present": true,
+        "matches": true
+      },
+      "483": {
+        "role": "Substrate binding",
+        "expected": "PHE",
+        "found": "PHE",
+        "present": true,
+        "matches": true
+      },
+      "107": {
+        "role": "*17 substitution T107I",
+        "expected": "THR",
+        "found": "THR",
+        "present": true,
+        "matches": true
+      },
+      "136": {
+        "role": "*29 substitution V136I",
+        "expected": "VAL",
+        "found": "VAL",
+        "present": true,
+        "matches": true
+      },
+      "296": {
+        "role": "*2/*17/*29/*10 shared R296C",
+        "expected": "ARG",
+        "found": "ARG",
+        "present": true,
+        "matches": true
+      },
+      "338": {
+        "role": "*29 substitution V338M",
+        "expected": "VAL",
+        "found": "VAL",
+        "present": true,
+        "matches": true
+      },
+      "34": {
+        "role": "*10 substitution P34S",
+        "expected": "PRO",
+        "found": "PRO",
+        "present": true,
+        "matches": true
+      },
+      "486": {
+        "role": "Shared by all variants S486T",
+        "expected": "SER",
+        "found": "SER",
+        "present": true,
+        "matches": true
+      }
+    },
+    "heteroatoms": {
+      "GOL": 7,
+      "HEM": 4,
+      "PO4": 1,
+      "RTZ": 8,
+      "ZN": 7
+    },
+    "waters": 504,
+    "heme_fe_coord": [
+      7.824,
+      26.318,
+      4.25
+    ],
+    "fe_to_c443_sg_angstrom": 2.388
+  }
+]
