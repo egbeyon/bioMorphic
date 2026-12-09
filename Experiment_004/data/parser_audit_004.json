@@ -1,0 +1,130 @@
+{
+  "generated_utc": "2026-12-09T20:39:36Z",
+  "rule": "See bm004_common.resolve_change. Unresolved rows exclude the allele from the strict missense-only set.",
+  "per_gene": {
+    "CYP2D6": [
+      {
+        "allele": "*145",
+        "locationid": 1355509,
+        "proteinlocation": "p.174_175insFRPx2; p.174_175insFRP",
+        "variantallele": "AAAGGGGCG(2)",
+        "note": "variantallele 'AAAGGGGCG(2)' matched 0 of alts [None, None]"
+      },
+      {
+        "allele": "*147",
+        "locationid": 1355509,
+        "proteinlocation": "p.174_175insFRPx2; p.174_175insFRP",
+        "variantallele": "AAAGGGGCG(2)",
+        "note": "variantallele 'AAAGGGGCG(2)' matched 0 of alts [None, None]"
+      },
+      {
+        "allele": "*58",
+        "locationid": 1355509,
+        "proteinlocation": "p.174_175insFRPx2; p.174_175insFRP",
+        "variantallele": "AAAGGGGCG(2)",
+        "note": "variantallele 'AAAGGGGCG(2)' matched 0 of alts [None, None]"
+      },
+      {
+        "allele": "*30",
+        "locationid": 1355509,
+        "proteinlocation": "p.174_175insFRPx2; p.174_175insFRP",
+        "variantallele": "AAAGGGGCG(2)",
+        "note": "variantallele 'AAAGGGGCG(2)' matched 0 of alts [None, None]"
+      },
+      {
+        "allele": "*40",
+        "locationid": 1355509,
+        "proteinlocation": "p.174_175insFRPx2; p.174_175insFRP",
+        "variantallele": "AAAGGGGCG(3)",
+        "note": "variantallele 'AAAGGGGCG(3)' matched 0 of alts [None, None]"
+      }
+    ],
+    "CYP2C9": [],
+    "CYP2B6": [],
+    "SLCO1B1": [],
+    "NUDT15": [
+      {
+        "allele": "*9",
+        "locationid": 949529,
+        "proteinlocation": "p.del17_18GV; p.V18_V19insGV",
+        "variantallele": "GAGTCG(2)",
+        "note": "variantallele 'GAGTCG(2)' matched 0 of alts [None, None]"
+      },
+      {
+        "allele": "*3",
+        "locationid": 949529,
+        "proteinlocation": "p.del17_18GV; p.V18_V19insGV",
+        "variantallele": "GAGTCG(3) or GAGTCG(4)",
+        "note": "variantallele 'GAGTCG(3) OR GAGTCG(4)' matched 0 of alts [None, None]"
+      },
+      {
+        "allele": "*6",
+        "locationid": 949529,
+        "proteinlocation": "p.del17_18GV; p.V18_V19insGV",
+        "variantallele": "GAGTCG(4)",
+        "note": "variantallele 'GAGTCG(4)' matched 0 of alts [None, None]"
+      }
+    ],
+    "DPYD": [],
+    "TPMT": [],
+    "G6PD": []
+  },
+  "mnv_corrections": {
+    "CYP2D6": [
+      {
+        "allele": "*149",
+        "from": "V136M",
+        "to": "V136I",
+        "reason": "codon-136 dinucleotide MNV (1660G>A + 1662G>C -> GTG>ATC)"
+      },
+      {
+        "allele": "*156",
+        "from": "V136M",
+        "to": "V136I",
+        "reason": "codon-136 dinucleotide MNV (1660G>A + 1662G>C -> GTG>ATC)"
+      },
+      {
+        "allele": "*157",
+        "from": "V136M",
+        "to": "V136I",
+        "reason": "codon-136 dinucleotide MNV (1660G>A + 1662G>C -> GTG>ATC)"
+      },
+      {
+        "allele": "*70",
+        "from": "V136M",
+        "to": "V136I",
+        "reason": "codon-136 dinucleotide MNV (1660G>A + 1662G>C -> GTG>ATC)"
+      },
+      {
+        "allele": "*164",
+        "from": "V136M",
+        "to": "V136I",
+        "reason": "codon-136 dinucleotide MNV (1660G>A + 1662G>C -> GTG>ATC)"
+      },
+      {
+        "allele": "*171",
+        "from": "V136M",
+        "to": "V136I",
+        "reason": "codon-136 dinucleotide MNV (1660G>A + 1662G>C -> GTG>ATC)"
+      },
+      {
+        "allele": "*155",
+        "from": "V136M",
+        "to": "V136I",
+        "reason": "codon-136 dinucleotide MNV (1660G>A + 1662G>C -> GTG>ATC)"
+      },
+      {
+        "allele": "*29",
+        "from": "V136M",
+        "to": "V136I",
+        "reason": "codon-136 dinucleotide MNV (1660G>A + 1662G>C -> GTG>ATC)"
+      },
+      {
+        "allele": "*165",
+        "from": "V136M",
+        "to": "V136I",
+        "reason": "codon-136 dinucleotide MNV (1660G>A + 1662G>C -> GTG>ATC)"
+      }
+    ]
+  }
+}

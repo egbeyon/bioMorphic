@@ -1,0 +1,19 @@
+# Experiment 004 — what does and does not belong in the repository.
+
+# Raw scraped HTML from the AlphaMissense browser: 38.8 MB of untrusted
+# downloaded content, kept only as a local cache so re-runs are fast. The
+# PARSED TSVs in data/alphamissense/ are the real inputs and ARE committed,
+# with a sha256 for each recorded in data/alphamissense_manifest_004.json.
+# An auditor re-derives these by re-running stage1a_alphamissense.py.
+data/alphamissense_dl/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Smoke-test output. Permuted-label results must never be mistaken for real
+# ones, and AD-17 requires them deleted before the confirmatory run.
+results/*_smoke.*
+
+# Local environment
+.venv/

@@ -1,0 +1,96 @@
+{
+  "experiment": "004",
+  "description": "Declarative gene panel for Experiment 004. Stage 0 reads ONLY this file; no gene name is hard-coded anywhere in the pipeline. Adding a gene is an edit here and nothing else.",
+  "cpic_api": "https://api.cpicpgx.org/v1",
+
+  "_ploidy_note": "ploidy drives the Hardy-Weinberg patient simulation. Autosomal genes are diploid in everyone. G6PD is X-linked: XY individuals are hemizygous (1 copy), XX are diploid. X-linked genes are NEVER pooled with the autosomal panel in any confirmatory test.",
+
+  "genes": [
+    {
+      "symbol": "CYP2D6",
+      "uniprot": "P10635",
+      "length_aa": 497,
+      "ploidy": "autosomal",
+      "track": "core",
+      "drugs": "codeine, antidepressants, tamoxifen"
+    },
+    {
+      "symbol": "CYP2C9",
+      "uniprot": "P11712",
+      "length_aa": 490,
+      "ploidy": "autosomal",
+      "track": "core",
+      "drugs": "warfarin, phenytoin, NSAIDs"
+    },
+    {
+      "symbol": "CYP2B6",
+      "uniprot": "P20813",
+      "length_aa": 491,
+      "ploidy": "autosomal",
+      "track": "core",
+      "drugs": "efavirenz, methadone"
+    },
+    {
+      "symbol": "SLCO1B1",
+      "uniprot": "Q9Y6L6",
+      "length_aa": 691,
+      "ploidy": "autosomal",
+      "track": "core",
+      "drugs": "simvastatin, atorvastatin"
+    },
+    {
+      "symbol": "NUDT15",
+      "uniprot": "Q9NV35",
+      "length_aa": 164,
+      "ploidy": "autosomal",
+      "track": "core",
+      "drugs": "thiopurines"
+    },
+    {
+      "symbol": "DPYD",
+      "uniprot": "Q12882",
+      "length_aa": 1025,
+      "ploidy": "autosomal",
+      "track": "core",
+      "drugs": "5-FU, capecitabine"
+    },
+    {
+      "symbol": "TPMT",
+      "uniprot": "P51580",
+      "length_aa": 245,
+      "ploidy": "autosomal",
+      "track": "core",
+      "drugs": "thiopurines"
+    },
+    {
+      "symbol": "G6PD",
+      "uniprot": "P11413",
+      "length_aa": 515,
+      "ploidy": "x_linked",
+      "track": "sensitivity_x_linked",
+      "drugs": "rasburicase, primaquine"
+    }
+  ],
+
+  "_excluded_note": "Pre-registered exclusions. These genes carry real clinical burden, but it is NOT predominantly missense, so a missense-effect-predictor audit cannot speak to them. Excluding them up front prevents the non-missense contamination that Experiment 003 had to correct after the fact.",
+  "excluded_genes": [
+    { "symbol": "CYP3A5",  "reason": "*3 is a splice defect" },
+    { "symbol": "CYP2C19", "reason": "*2 splice, *3 stop, *17 promoter" },
+    { "symbol": "VKORC1",  "reason": "-1639G>A promoter variant" },
+    { "symbol": "UGT1A1",  "reason": "*28 TATA-box promoter repeat" }
+  ],
+
+  "biogeographic_groups": [
+    "European",
+    "Sub-Saharan African",
+    "African American/Afro-Caribbean",
+    "East Asian",
+    "Central/South Asian",
+    "American",
+    "Latino",
+    "Near Eastern",
+    "Oceanian"
+  ],
+
+  "esm_token_limit": 1022
+}
